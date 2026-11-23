@@ -46,9 +46,9 @@ to this person's work. The [art-direction guide](references/art-direction.md#des
 works through both decisions.
 
 When you ask, wait for the reply. These questions are for the person commissioning the site.
-If the brief already answers them, or the person says "you choose", go straight to the build.
-Use a fitting game moment and implement the first useful action **and its result**. The
-[build workflow](references/workflows/build.md) carries that choice into the rest of the site.
+If the brief already answers them, or the person says "you choose", design the journey from what you know.
+When someone invokes this skill to build a page or opening, [find a fitting mechanic across the bundled game library](references/art-direction.md#choose-a-reference-for-a-reason). Use it to invent what visitors do on the main journey. A game-themed hero and linked cards cannot stand in for that interaction. Before settling the layout, [specify the visitor journey](references/workflows/build.md#specify-the-visitor-journey) around the owner’s work. Build it first and use the same acceptance criteria through [verification](references/workflows/verify.md#verify-the-visitor-journey). When the user asks to plan first, present that journey and wait for the go-ahead before editing.
+For a styling or component-only request, apply the reference and checks to the requested surface.
 Give each content destination an address that opens it directly, including a fragment in a single-file
 site. After a choice from the entrance, browser Back restores the chosen item and its focus.
 On a direct visit, offer a link to the entrance and preserve the visitor's actual browser history.

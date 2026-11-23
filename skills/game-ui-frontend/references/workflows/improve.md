@@ -38,7 +38,7 @@ Map the visitor's first decision and its destination to a [game screen](../layou
 
 ## 4. Gather evidence
 
-For each prioritised screen type:
+For a page redesign, [search by what the visitor needs to do](../art-direction.md#choose-a-reference-for-a-reason) across the bundle first. Narrow to the relevant screen types as the direction takes shape. For a component, start with the screen type it serves.
 
 ```
 node scripts/library.mjs search --bundled --screen character_select
@@ -54,7 +54,7 @@ Frame each direction around what the visitor came to decide. Use [the art-direct
 to name what stays visible, what changes on selection and what opens on request. In the mock, replace any
 ornamental numbering, filler labels or repeated card copy with space for the subject itself.
 
-For a requested comparison, render 2–3 directions that differ in material, shape and motion. For a direct request to change the site, develop one evidence-backed direction and proceed to implementation. For each direction describe:
+For a requested comparison, render 2–3 directions that differ in material, shape and motion. For a direct request to change the site, develop one evidence-backed direction. For each direction describe:
 
 - **Name** and a one-line idea ("Print registration desk").
 - **Evidence**: which observations informed which decision.
@@ -67,8 +67,7 @@ For a comparison of visual directions, build each candidate as a static mock of 
 Create a fresh directory in the system temporary folder for the draft HTML and CSS. Start from
 `templates/tokens.css` and the matching template in the temporary skill.
 
-For a gameplay-led redesign, exercise the visitor's complete action in a working prototype instead. Give
-the critic the task and the visitor's current route so they can compare the result, effort and ability to recover.
+For a gameplay-led opening or page redesign, [specify the visitor journey](build.md#specify-the-visitor-journey) and build its first complete action. Give the same acceptance criteria and route to Unslop and the critic. If the user requests a plan first, present it and wait before editing.
 
 When comparing candidates, capture them together.
 
@@ -98,6 +97,8 @@ node scripts/verify.mjs <url> --selector "<css for the control>" [--context "<cs
 Fix every `fail`, consider every `warn`, and **look at the strips** (`states-strip.png`, `enter-strip.png`,
 `exit-strip.png`) to judge the art itself; the script checks behaviour, not taste. Repeat until clean or
 until 3 rounds, then report what remains. See [verify.md](verify.md).
+
+For a game-led opening or page, [verify the visitor journey](verify.md#verify-the-visitor-journey) as well. If the approved game-derived action or result is missing, repair it before completing the redesign.
 
 ## 8. Report
 

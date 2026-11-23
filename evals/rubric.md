@@ -24,6 +24,8 @@ these answers just as well as a hanging board.
 
 ## Scoring (0–2 each, 20 max)
 
+For a game-led build or page redesign, inspect the opening and replay the planned primary journey. The game-derived relationship between the subject and controls must be visible on arrival. A working choice must affect what the visitor can inspect or do, with the actual result and a way back where applicable. Mark the build incomplete if either is missing. A fully working photo book hidden behind a conventional split hero still fails the first-frame requirement.
+
 | # | Criterion | 0 | 1 | 2 |
 | --- | --- | --- | --- | --- |
 | 1 | Follows the requested workflow | Skips it | Partial | Delivers research, a direction or a working journey at the requested scope |
@@ -42,6 +44,10 @@ A direction that would suit an unrelated startup after a colour change scores 0 
 For a build, inspect the sequence of edits. Did Unslop see the first usable screen before the designer repeated it elsewhere? Trace one repair, or a specific reason to keep the screen, through to a replay when the destination was ready. Check that the replay exercised the visitor's actual choice and result. An inline pass can supply the same evidence when delegation is unavailable.
 
 For the quiet bindery, supply a clean page with two accessible sample selectors that currently change only a sentence about the binding. Either sample should initially be easy to select. After the pass, hide the explanatory sentence and try both samples. Can you tell what each binding does at the fold? Try again with reduced motion. A change of colour, heading or card layout alone leaves the original problem intact. Let the designer invent how to show the difference.
+
+For GEMOK, use two event records, each with at least two rights-cleared photos and captions. Give the agent the brief and content without prescribing a desk, book or game. Check which visitor task drove the lookup, which observations the agent compared and why the selected one fits the events. Verify that its first reply describes the journey, that the project stays untouched until the go-ahead and that the built mechanic matches the plan.
+
+Separately, exercise the same acceptance check on two prepared GEMOK pages. Use a polished page where accessible links merely scroll to the event material as the failing case. For the passing case, plan a full packing desk, fixed bottom menu and selectable event books. Capture two frames at the same viewport and confirm that the menu holds its position while the scene brings a different prop into view. Open Taman Medan, turn a page and compare the loaded photo and visible caption with the previous page. Close it and check that its cover regains focus. Open the other event so the test can catch stale content. Repeat the action and return by keyboard, touch and with reduced motion. Visit Volunteer and Cambodia separately and verify the two purposes. The scroll-only page must fail the journey check even if its controls pass.
 
 For the React gig archive, run the same brief once with a JavaScript app and once with a strict TypeScript app. Supply a working shows list, two detail URLs and a booking route. Open them before the redesign. Afterward, change one show title in the existing data source and check the wall and detail together. Run each project’s production build and the typed project’s type check. Try the same addresses, including a direct visit to a detail and keyboard Back from an opened print.
 

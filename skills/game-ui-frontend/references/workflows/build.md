@@ -1,10 +1,10 @@
 # Build a website from a game interaction
 
-Start with the [short brief in the skill](../../SKILL.md#when-someone-says-build-my-website-with-this). Ask for the missing decisions in one exchange. After the reply, make the site. If the user requested a new opening for an existing site, wire it to the real routes and keep the rest of the site within the requested scope.
+Start with the [short brief in the skill](../../SKILL.md#when-someone-says-build-my-website-with-this). Ask for the missing decisions in one exchange. Use the answers to design the first complete journey. If the user requested a new opening for an existing site, wire it to the real routes and keep the rest of the site within the requested scope.
 
 ## Choose what the visitor gets to do
 
-Use [one real example of the work](../art-direction.md#design-from-one-real-example) before picking a game. For a collection, establish how its owner groups the pieces and what deserves a closer look. For a tool, follow an input through the work it performs to an output someone can inspect. Use the [opening studies](../research/title-screens.md) or [catalogue](../research/catalog.md) to find the relevant decision, which might be browsing, preparation, work in progress or a result. When the user names a game, resolve its edition in the bundle. If it’s absent, identify the studied analogue and what it shares with the requested experience.
+Use [one real example of the work](../art-direction.md#design-from-one-real-example) before picking a game. For a collection, establish how its owner groups the pieces and what deserves a closer look. For a tool, follow an input through the work it performs to an output someone can inspect. [Search the bundled studies by decision](../art-direction.md#choose-a-reference-for-a-reason), whether it happens at browsing, preparation, work in progress or a result. When the user names a game, resolve its edition in the bundle. If it’s absent, identify the studied analogue and what it shares with the requested experience.
 
 | What the brief needs | What happened in the game | What that could become |
 | --- | --- | --- |
@@ -13,17 +13,29 @@ Use [one real example of the work](../art-direction.md#design-from-one-real-exam
 | Let someone explore and retrace their steps | In *Gran Turismo* on PSP an illuminated shelf leads to the collection and an individual car. Back restores the shelf grid. [Handheld shelf study](../research/gran-turismo-menus.md) | A ceramics archive can give each glaze a shelf. Carry the chosen glaze into the pot details, then return to that shelf with focus intact. |
 | Give a choice consequences | *Warframe* leaves neighbouring nodes visible when a mission brief opens and exposes relevant preparation in Navigation. [Mission selection study](../research/warframe-navigation.md) | Selecting a workshop on a studio plan shows its actual times and requirements. Carry the session the visitor picks into the existing reservation flow. |
 
-These are examples of reasoning from a source. Find another bundled moment when it fits the brief better. Use a second study when it answers a different design question, such as how the destination opens. Record the edition and observation ID or documented playhead in the build notes you give the user. Keep the observed behaviour and your proposed web interaction distinct. A game screenshot can support a composition while leaving its hover timing open.
+These are examples of reasoning from a source. Find another bundled moment when it fits the brief better. Use a second study when it answers a different design question, such as how the destination opens. A game screenshot can support a composition while leaving its hover timing open.
 
-Draw the screen first with one object selected. Show where the visitor is, what they can operate, and what selecting a neighbour would change. Then build the resting pose and the return trip around it. Use the [controls by edition](../research/catalog.md#by-game) or [handheld footage](../research/handheld-control-footage.md) for the decision and the [control study](../research/target-and-menu-controls.md) for construction. If the first sketch is a headline, a pitch and rows of cards, take the strongest verb in the brief and put the visitor where they can perform it. A visitor booking an open studio could start on its floor plan with a room selected, turn towards another room and see that room’s available sessions.
+Use the [controls by edition](../research/catalog.md#by-game) or [handheld footage](../research/handheld-control-footage.md) for the decision and the [control study](../research/target-and-menu-controls.md) for construction.
+
+## Specify the visitor journey
+
+Before settling the layout of a game-led opening or page, use one named item from the brief to describe the whole journey. Record the edition and observation ID or documented playhead. Name the choice the game made and the behaviour you’ll adapt. Keep the owner’s requirements, the observed source and the original design decisions clear.
+
+- **Arrival.** Make the game-derived arrangement of the subject and controls the first usable view. Name what occupies the frame, where the controls sit relative to it and what the first action operates. In a chapter selector, the event photographs and their frames can be the choices themselves. The selected chapter belongs to the same scene.
+- **Idle.** Say what stays readable and anchored and what moves, if anything. If the brief calls for an idle animation, name which element moves and what stops it.
+- **Intent.** Give an input and its visible effect. If a new selection changes the scene, name what reframes or updates and what stays fixed. State what a first tap does without a hover preview.
+- **Activation.** Say what opens or changes for that exact item. Name one interaction with the real content or result, and what visibly changes when it succeeds.
+- **Return.** Say how the visitor gets back and which selection, view and focus they recover. Call out any different behaviour on a phone or with reduced motion.
+
+Give the builder and reviewers the same acceptance criteria. If a later correction changes the plan, update the affected step and its check. A plan can live in the conversation or handoff. Show it and wait before editing when the user asks for plan first.
+
+Check both composition and action. If the first frame is a standard headline and CTA column beside an illustration or generic preview panel, rebuild the frame around the chosen game relationship. An interactive feature behind that layout cannot substitute for a game-led opening. Name what a visitor would lose if the interaction were replaced by section links. If a focus effect and a jump down the page let them make the same decisions and learn the same things, take the strongest verb in the brief and design the opening around it. Ordinary routes and fragments can carry a real selection or open its result.
 
 ## Let the start screen do useful work
 
-Once the first control works with real or representative content, hand its screen to the [Unslop agent](../../agents/unslop.md) before propagating the pattern to other pages. Supply the visitor's task, route or local file, selected game moment and editable files. Resume that role when the destination is wired so it can verify the selection, outcome and return together.
+Build one named item through to its working result and return before extending the layout. Give it a recognisable action on a visibly shaped button or link. Hand the first usable scene to the [Unslop agent](../../agents/unslop.md) with the acceptance criteria, route or local file and editable files. Once the full journey works, have Unslop replay it and give the same criteria to the [design critic](../../agents/game-design-critic.md).
 
-Compose the first viewport around something that belongs to this particular site. Give the visitor one readily identifiable action on a visibly shaped button. Choose what can move while they linger, what reacts to browsing, and what changes only when they commit. Spend the strongest transition on a meaningful change of context. A compulsory “Press Start” that simply reveals a conventional homepage adds a click.
-
-Follow one item all the way through. Which performance did they choose? Do the venue and times on the destination belong to that show? Can they come back, pick the other show and get its details? Carry the same subject, selection and control language through the requested pages. Source the wider design from the bundled studies too. Keep forms, reading and navigation straightforward wherever they already serve the visitor.
+Keep early rendering cheap. A still scene and native controls can prove how a choice opens real content while the final artwork is in progress. If the plan calls for 3D or idle motion, keep that requirement and let the scene load behind a usable first frame. The fallback carries the same item, action, result and return. Keep forms, reading and navigation direct wherever they already serve the visitor.
 
 ## Deliver the working site
 
@@ -33,7 +45,7 @@ Give a mouse and a keyboard the same preview. Let a phone visitor reach the dest
 
 Where a visitor deliberately marks a detail, keep it independent of ordinary session progress. Save a passage at 2:12, listen on to 3:04, then open its shared address in the same browser. It should land at 2:12 even though Resume belongs at 3:04. For a large scene, [the city-streaming study](../research/streaming-a-city.md) shows how to prioritise that destination while keeping the rest of the space usable.
 
-Test the detail the design promised. On a photo board, enlarge a print, inspect a second region of your choice, then fit the image and return to its place. For a software demo, run two inputs and compare their actual outputs. In a connected product check the outcome against the service response. Report the working path, the specific game moment that shaped it and what you verified. Keep evidence, intake questions and critique in the conversation, outside the visitor-facing interface.
+[Verify the visitor journey](verify.md#verify-the-visitor-journey) against the recorded acceptance criteria before handing over a game-led page. Repair a missing or mismatched consequence and replay it. Report the path, the game moment that shaped it and what you observed. Keep evidence, intake questions and critique in the conversation, outside the visitor-facing interface.
 
 ## JavaScript and TypeScript
 

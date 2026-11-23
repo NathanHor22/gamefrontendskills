@@ -1,5 +1,11 @@
 [
   {
+    "id": "gemok-first-working-journey",
+    "workflow": "build",
+    "prompt": "Build a fast homepage for GEMOK with the game-ui-frontend skill. We share food and want people to explore what happened at our Taman Medan and Ampang Hilir giveaways. People can register interest in future volunteer events. The Cambodia programme is information only. Use the two event records and photos supplied in the project. Plan first and wait before building.",
+    "must": ["finds relevant game evidence by the visitor's task and explains why the chosen mechanic fits the event material", "before editing, proposes a subject-specific journey with a bundled source, control placement, idle, intent, activation and return", "waits for the go-ahead before editing", "renders the game-derived relationship between the event material and controls in the first frame", "carries the same behaviour from the plan through the first working implementation and browser review", "lets visitors do and perceive something with the event material beyond scrolling to a section", "tests two events and checks the actual content and restored selection or focus", "keeps future volunteer interest distinct from the Cambodia programme"]
+  },
+  {
     "id": "existing-react-gig-archive",
     "workflow": "improve",
     "prompt": "My gig archive is a React app. Turn the shows list into a wall of prints in set-list order. Keep the show pages people already share, and keep the booking link working.",

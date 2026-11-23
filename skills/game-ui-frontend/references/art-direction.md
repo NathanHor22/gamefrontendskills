@@ -27,6 +27,10 @@ the visitor's verb, the rule that makes the choice meaningful, the visible resul
 forward or tried again. The [complete essay readings](research/essay-readings.md) connect each film to a decision it can help the visitor make. The [print room](../templates/print-room.html) is a working example of a spatial
 workbench with a startup and an exportable result.
 
+Search the whole bundled catalogue by what the visitor needs to do. Use the action and its feedback as search terms, such as `journal page turn` for inspecting an event record or `reframe commands` for a menu that previews another part of a scene. Search across screen types first, then narrow by a relevant screen or a game the user names. Read the observation with `show --bundled <id>` and open its linked study for context. In a chat, use the catalogue and the decision table below. [Library commands](library.md) · [Catalogue](research/catalog.md)
+
+When the brief leaves the game open, find two genuinely different ways games handle the decision where the library has the evidence. Pick the one that makes this owner’s material more useful to the visitor. For a giveaway archive, a fixed menu can help people choose a project. The PSP *Indiana Jones and the Staff of Kings* shows how a physical journal can fill the view and become readable. Someone checking the next giveaway’s availability needs the dates and places before committing, so a preparation menu may be the better fit. Record the reason for the choice in the handoff. [Journal observation and transfer](research/target-and-menu-controls.md)
+
 | If the brief depends on… | Study | Decide |
 | --- | --- | --- |
 | Opening a site like a game title screen or main menu | [Title-screen study and transfer workflow](research/title-screens.md) | What stays readable while the scene moves? What does browsing a choice change before someone commits? |

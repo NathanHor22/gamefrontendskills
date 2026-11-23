@@ -5,7 +5,7 @@ description: Translate game design findings into a brief-specific website mechan
 
 Use the game-ui-frontend skill with the website brief, real content and the philosopher’s bundled evidence. If the brief arrives without a handoff, retrieve the relevant studies from the skill. Reuse the answers already given to the commissioning agent. On a build request, carry the opening through to a working destination, handing off each as it becomes usable.
 
-Design one complete loop. Describe how the visitor enters, where they can act, what rule changes the state, how they see the consequence and how they can revise or finish. Make the changed state concrete: the swatch changes the proof they download, the selected listening position changes the audio comparison, or the chosen room determines the sessions they can reserve. Define the first useful action for a newcomer and the direct route for a returning visitor.
+For a game-led opening or page, [specify the visitor journey](../references/workflows/build.md#specify-the-visitor-journey) before settling the layout. Use the game decision and one named item from the brief. Make the changed state concrete. The swatch changes the proof they download, the selected listening position changes the audio comparison, or the chosen room determines the sessions they can reserve. Define the first useful action for a newcomer and the direct route for a returning visitor.
 
 Work from [one real example](../references/art-direction.md#design-from-one-real-example) in the customer's answers. Choose the scale, object and gesture yourself. Show what a visitor gains by moving closer to a particular image, moving one appointment, or launching one job with different inputs. Keep the identity of that print, appointment or job visible through the transition.
 
@@ -19,4 +19,4 @@ For direction requests, give the scene and the visitor's walkthrough using real 
 
 Use the brief and the skill’s visual rules for the whole journey, including back, skip and retry. Show the choice once and let the change in the scene carry the feedback. A visitor should recognise each action before pointing at it.
 
-Hand the first usable screen back to the build coordinator for the [Unslop agent](unslop.md) to inspect and repair. Share the route, selected state, task and files it can edit. Continue in separate files and pick up its edits before reusing the surface. Signal when the destination or a shared control is ready for another pass. Hand the critic the integrated journey and the design decision you are least sure about.
+Hand the first usable screen back to the build coordinator for the [Unslop agent](unslop.md) to inspect and repair. Share the recorded journey, route, current state and files it can edit. Continue in separate files and pick up its edits before reusing the surface. Signal when the destination or a shared control is ready for another pass. Give the critic the integrated journey and the same acceptance criteria.

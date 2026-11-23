@@ -18,6 +18,16 @@ native input), one or two instances per component type. Always **look at the str
 
 For a React project, point the scripts at the route served by the app. Include the hash when the router uses addresses such as `/#/shows`. If opening the contact sheet mounts its controls, pass the opener with `--click-first` and select a print with `--selector`. Then open a print yourself to check its destination and the return trip.
 
+## Verify the visitor journey
+
+Replay the [planned journey](build.md#specify-the-visitor-journey) from the actual entry point. `verify.mjs` measures control states and releases away from links. Use the browser separately to activate the control and inspect what it delivers.
+
+1. Inspect the first rendered frame on desktop and phone before interacting. Identify the game-derived relationship between the work and the controls in that frame. Check that it survives without branding or motion and fills the role of the opening. A conventional pitch beside a preview panel fails this composition check even if the preview updates. Check placement against the viewport or scene landmark. Compare idle and intent in the same rendered region and identify what framed, moved or appeared. A screenshot difference from a changed button colour, focus ring or page scroll cannot prove that an object came into view.
+2. Activate a named choice and carry out the planned action in its destination. Check the actual photo, caption, audio, data, or artifact against that choice. Try a second choice when available. For an event book, capture the first page, turn it, then verify that the loaded image and caption both changed within the same book. In a connected product verify the result with the service response.
+3. Return and inspect the selection, framing and focus. Try the core trip by keyboard, on a touch viewport and with reduced motion. If optional artwork loads separately, run the trip with that artwork unavailable. Check that arriving visitors can operate the first useful control without waiting for it.
+
+Record the input and observed result for each promised change. Mark an unrun check as unverified. A missing game-derived opening composition or a trip reduced to restyled section links needs repair and replay before the build is complete.
+
 ## Review the rendered design
 
 - Start with the full desktop and phone screens. Trace the main layout and the first action back to the visitor's goal and the selected game study. If swapping in any other client’s name would leave the same hero, cards and call to action, redesign that screen around what this visitor came to do.

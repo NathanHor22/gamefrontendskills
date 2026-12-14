@@ -26,9 +26,13 @@ Replay the [planned journey](build.md#specify-the-visitor-journey) from the actu
 2. Activate a named choice and carry out the planned action in its destination. Check the actual photo, caption, audio, data, or artifact against that choice. Try a second choice when available. For an event book, capture the first page, turn it, then verify that the loaded image and caption both changed within the same book. In a connected product verify the result with the service response.
 3. Return and inspect the selection, framing and focus. Try the core trip by keyboard, on a touch viewport and with reduced motion. If optional artwork loads separately, run the trip with that artwork unavailable. Check that arriving visitors can operate the first useful control without waiting for it.
 
+For a 3D scene, also run the [model and scene checks](model.md#12-verify-the-model-and-the-scene): silhouette against the reference, part anchors, draw calls and memory, LOD switching, frame time, physics consistency, leaks and the fallback.
+
 Record the input and observed result for each promised change. Mark an unrun check as unverified. A missing game-derived opening composition or a trip reduced to restyled section links needs repair and replay before the build is complete.
 
 ## Review the rendered design
+
+Apply the [rendered final-cut gate](../creative-direction.md#the-orchestrator-owns-the-final-cut) using the recorded frame and motion score. Compare idle, focus, commit, reveal and return at desktop and phone widths. Press during a preview, switch targets mid-transition, and close before the reveal settles. Check pivot, anchors, occlusion and focus against the planned shots. Verify optional sound muted, the reduced-motion result, and direct entry from an independent address. After a correction replay the failing input and its neighbours, then complete the entire journey.
 
 - Start with the full desktop and phone screens. Trace the main layout and the first action back to the visitor's goal and the selected game study. If swapping in any other client’s name would leave the same hero, cards and call to action, redesign that screen around what this visitor came to do.
 - Inspect headings, card corners and navigation for standalone slashes, `/ 02`, `03 / SERVICES`, padded counters and repeated tiny labels. Include marks drawn by CSS or SVG that a text search misses. Remove each one whose loss would leave the visitor equally informed. Check that actual prices, quantities, named steps and error messages remain readable.

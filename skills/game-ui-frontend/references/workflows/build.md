@@ -27,7 +27,7 @@ Before settling the layout of a game-led opening or page, use one named item fro
 - **Activation.** Say what opens or changes for that exact item. Name one interaction with the real content or result, and what visibly changes when it succeeds.
 - **Return.** Say how the visitor gets back and which selection, view and focus they recover. Call out any different behaviour on a phone or with reduced motion.
 
-Give the builder and reviewers the same acceptance criteria. If a later correction changes the plan, update the affected step and its check. A plan can live in the conversation or handoff. Show it and wait before editing when the user asks for plan first.
+Set the [whole frame and motion score](../creative-direction.md#commit-to-the-whole-frame) before section layout. Use the [concept veto](../creative-direction.md#the-orchestrator-owns-the-final-cut) before building and the first-working-journey veto before scaling it out. Give the builder and reviewers the same acceptance criteria. If a later correction changes the plan, update the affected step and its check. A plan can live in the conversation or handoff. Show it and wait before editing when the user asks for plan first.
 
 Check both composition and action. If the first frame is a standard headline and CTA column beside an illustration or generic preview panel, rebuild the frame around the chosen game relationship. An interactive feature behind that layout cannot substitute for a game-led opening. Name what a visitor would lose if the interaction were replaced by section links. If a focus effect and a jump down the page let them make the same decisions and learn the same things, take the strongest verb in the brief and design the opening around it. Ordinary routes and fragments can carry a real selection or open its result.
 
@@ -35,7 +35,7 @@ Check both composition and action. If the first frame is a standard headline and
 
 Build one named item through to its working result and return before extending the layout. Give it a recognisable action on a visibly shaped button or link. Hand the first usable scene to the [Unslop agent](../../agents/unslop.md) with the acceptance criteria, route or local file and editable files. Once the full journey works, have Unslop replay it and give the same criteria to the [design critic](../../agents/game-design-critic.md).
 
-Keep early rendering cheap. A still scene and native controls can prove how a choice opens real content while the final artwork is in progress. If the plan calls for 3D or idle motion, keep that requirement and let the scene load behind a usable first frame. The fallback carries the same item, action, result and return. Keep forms, reading and navigation direct wherever they already serve the visitor.
+Keep early rendering cheap. A still scene and native controls can prove how a choice opens real content while the final artwork is in progress. If the plan calls for 3D or idle motion, keep that requirement and let the scene load behind a usable first frame. When no suitable model exists, or a scene needs physics or a performance budget, follow the [model and scene workflow](model.md). The fallback carries the same item, action, result and return. Keep forms, reading and navigation direct wherever they already serve the visitor.
 
 ## Deliver the working site
 

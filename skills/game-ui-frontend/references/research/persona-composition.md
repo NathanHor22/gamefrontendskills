@@ -32,6 +32,8 @@ The full 22:45 recording was checked against all 636 nonempty English auto-capti
 
 The opening also makes a point before the host speaks. In the frame debugger at 0:01 the classroom has depth and almost no colour. Character regions appear in isolation at 0:05, silhouettes fill seats at 0:09 and the recognisable title screen has arrived by 0:12 with New Game, Load Game and Config together. These are intermediate render views. They do not establish that players wait through those phases on startup. A separate speech-recognition pass on the source audio found no distinct introductory explanation before the greeting. At 0:26–0:44 the battle montage mixes game sound with a short, unclear vocal fragment. It gives no dependable additional instruction for the menu. [Debugger opening](https://www.youtube.com/watch?v=dVWkPADNdJ4&t=0s) · [Battle montage](https://www.youtube.com/watch?v=dVWkPADNdJ4&t=26s)
 
+Kumagai's account of tuning motion and checking localized menus gives production context for the captured composition. [Studio decisions and a record-label adaptation](studio-decisions.md#library-anchors)
+
 ## Original direction for a ceramics archive
 
 For “let visitors explore our vessels and the marks left by firing,” start with a side-lit silhouette of one pot. Use a photographic cutout for its surface and an ink shape behind its rim. Print **Inspect glaze** inside a glazed-tile button where the two meet. On focus or hover, a sliver of the ink shape peels past the rim, settles, then retracts behind the pot on leave. Activating the tile reveals a close crop of the actual glaze and a readable material note. The crop also works as a still on touch and reduced motion.

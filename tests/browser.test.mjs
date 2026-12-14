@@ -20,6 +20,138 @@ else {
   }
 }
 const out = () => fs.mkdtempSync(path.join(os.tmpdir(), "guf-browser-"));
+const normalizeFileDrive = url => url.replace(/^file:\/\/\/([a-z]):\//i, (_, drive) => `file:///${drive.toUpperCase()}:/`);
+
+test("proof table moves ink between fixed controls, registers the print, and restores the bed", { skip }, async () => {
+  const { chromium } = await import("playwright");
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ viewport: { width: 1100, height: 700 }, reducedMotion: "reduce" });
+    await page.goto(pathToFileURL(path.join(T, "proof-table.html")).href);
+    const midnight = page.getByRole("button", { name: "Midnight" });
+    const vermilion = page.getByRole("button", { name: "Vermilion" });
+    const register = page.getByRole("button", { name: "Register & pull" });
+    const save = page.getByRole("button", { name: "Download SVG" });
+    const sun = page.locator("#sun");
+    const roller = page.locator(".roller");
+    const style = (locator, property) => locator.evaluate((element, key) => getComputedStyle(element)[key], property);
+    const initialOffset = await style(sun, "transform");
+    const initialBounds = await vermilion.boundingBox();
+    assert.ok(initialBounds.y + initialBounds.height <= 684, "the controls leave a bottom margin");
+    const initialRoller = await roller.boundingBox();
+    assert.equal((await midnight.boundingBox()).x, initialRoller.x);
+    await vermilion.press("Space");
+    assert.equal(await vermilion.getAttribute("aria-pressed"), "false");
+    assert.equal(await style(sun, "opacity"), "0");
+    assert.equal(await register.isDisabled(), true);
+    assert.ok(Math.abs((await roller.boundingBox()).x - initialBounds.x) < 1);
+    assert.deepEqual(await vermilion.boundingBox(), initialBounds);
+    await midnight.click();
+    assert.equal(await style(page.locator("#night"), "opacity"), "0");
+    assert.equal((await roller.boundingBox()).x, initialRoller.x);
+    await midnight.click();
+    await vermilion.click();
+    await register.press("Enter");
+    assert.equal(new URL(page.url()).hash, "#impression");
+    assert.notEqual(await style(sun, "transform"), initialOffset);
+    assert.equal(await style(sun, "transform"), "matrix(1, 0, 0, 1, 0, 0)");
+    assert.equal(await save.evaluate(button => button === document.activeElement), true);
+    const marks = await page.locator(".registration path").evaluateAll(paths =>
+      paths.map(path => path.getAttribute("d")));
+    assert.equal(marks.length, 2);
+    const downloaded = page.waitForEvent("download");
+    await save.click();
+    const file = await downloaded;
+    assert.equal(file.suggestedFilename(), "signal-point-relief.svg");
+    const svg = fs.readFileSync(await file.path(), "utf8");
+    assert.match(svg, /width="2000" height="1300"/);
+    assert.match(svg, /id="sun"/);
+    assert.match(svg, /id="night"/);
+    for (const mark of marks) assert.ok(mark && !svg.includes(mark), "the export omits the registration mark");
+    await page.goBack();
+    await register.waitFor();
+    assert.equal(await style(sun, "transform"), initialOffset);
+    assert.equal(await register.evaluate(button => button === document.activeElement), true);
+    assert.equal(await vermilion.getAttribute("aria-pressed"), "true");
+    assert.ok(Math.abs((await roller.boundingBox()).x - initialBounds.x) < 1);
+    await page.goForward();
+    await save.waitFor();
+    assert.equal(await save.isEnabled(), true);
+  } finally {
+    await browser.close();
+  }
+});
+
+for (const [width, height] of [[375, 500], [390, 581], [700, 600], [700, 800]]) {
+  test(`proof table keeps the full sheet visible at ${width}x${height}`, { skip }, async () => {
+    const { chromium } = await import("playwright");
+    const browser = await chromium.launch();
+    try {
+      const page = await browser.newPage({ viewport: { width, height }, hasTouch: true, isMobile: true });
+      await page.goto(pathToFileURL(path.join(T, "proof-table.html")).href);
+      const sheet = await page.locator(".sheet").boundingBox();
+      const tray = await page.locator(".press").boundingBox();
+      assert.ok(sheet.width > 0 && sheet.y >= 0 && sheet.y + sheet.height < tray.y,
+        "the tray leaves the complete print visible");
+      assert.ok(tray.y + tray.height <= height, "the controls fit without scrolling");
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+    } finally {
+      await browser.close();
+    }
+  });
+}
+
+test("proof table reserves room for the print and scrolls to controls on a landscape phone", { skip }, async () => {
+  const { chromium } = await import("playwright");
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ viewport: { width: 568, height: 320 }, hasTouch: true, isMobile: true });
+    await page.goto(pathToFileURL(path.join(T, "proof-table.html")).href);
+    const sheet = await page.locator(".sheet").boundingBox();
+    const tray = await page.locator(".press").boundingBox();
+    assert.ok(sheet.width >= 160, "the print remains large enough to inspect");
+    assert.ok(sheet.y + sheet.height < tray.y, "the tray follows the complete print");
+    const vermilion = page.getByRole("button", { name: "Vermilion" });
+    await vermilion.tap();
+    assert.ok(await page.evaluate(() => window.scrollY > 0), "the document scrolls to the controls");
+    assert.equal(await vermilion.getAttribute("aria-pressed"), "false");
+  } finally {
+    await browser.close();
+  }
+});
+
+test("proof table supports touch, interrupted presses, and direct links on a short phone", { skip }, async () => {
+  const { chromium } = await import("playwright");
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ viewport: { width: 375, height: 500 }, hasTouch: true, isMobile: true });
+    const url = pathToFileURL(path.join(T, "proof-table.html")).href;
+    await page.goto(url + "#impression");
+    const save = page.getByRole("button", { name: "Download SVG" });
+    const back = page.getByRole("link", { name: "Back to the bed" });
+    const press = page.getByRole("button", { name: "Register & pull" });
+    const vermilion = page.getByRole("button", { name: "Vermilion" });
+    assert.equal(await save.isEnabled(), true);
+    await back.tap();
+    await press.waitFor();
+    assert.equal(new URL(page.url()).hash, "#workbench");
+    const bounds = await press.boundingBox();
+    assert.ok(bounds.y >= 0 && bounds.y + bounds.height <= 500);
+    assert.equal(await page.locator("main:target").count(), 1);
+    await vermilion.tap();
+    assert.equal(await press.isDisabled(), true);
+    await vermilion.tap();
+    await press.tap();
+    await back.tap();
+    await press.waitFor();
+    assert.equal(await page.locator("body").getAttribute("data-clamped"), null);
+    await press.tap();
+    assert.equal(await save.isEnabled(), true);
+    assert.equal(new URL(page.url()).hash, "#impression");
+  } finally {
+    await browser.close();
+  }
+});
 
 test("browser runs get distinct system temporary directories and honor explicit output", () => {
   const project = out();
@@ -259,12 +391,12 @@ test("audit inventories distinct hash routes and skips duplicate sections and ac
   fs.writeFileSync(path.join(dir, "about.html"), "<!doctype html><h1>About</h1>");
   const url = pathToFileURL(app).href;
   const { report } = await audit(url + "#!/intro#opening", { pages: 10, viewports: [800], axe: false, out: dir });
-  assert.deepEqual(report.pages.map(p => [p.url, p.desktop.headings[0].text]), [
+  assert.deepEqual(report.pages.map(p => [normalizeFileDrive(p.url), p.desktop.headings[0].text]), [
     [url + "#!/intro", "#!/intro"],
     [url + "#/work?tag=new", "#/work?tag=new"],
     [url + "#/work?tag=old", "#/work?tag=old"],
     [new URL("about.html", url).href, "About"],
-  ]);
+  ].map(([url, heading]) => [normalizeFileDrive(url), heading]));
 });
 
 test("browser scripts refuse sites marked no_automated_access", { skip }, async () => {

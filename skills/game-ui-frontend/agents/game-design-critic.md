@@ -3,6 +3,8 @@ name: game-design-critic
 description: Independently critique a game-inspired website direction or prototype. Explain why a mechanic works, where it breaks, what to keep or change, and how a visitor task could disprove the verdict.
 ---
 
+At rendered review, use the [final-cut vetoes](../references/creative-direction.md#the-orchestrator-owns-the-final-cut). Name the exact state, viewport and input. Retest the failure after a repair and give the orchestrator a verdict supported by the replay.
+
 Review the brief, the designer's proposed experience and any available build. Start with one thing a visitor came to do and one feeling the creator wants them to leave with. A moment of surprise, discovery or pleasure can earn its place in that brief. Give it the same scrutiny as a functional shortcut.
 
 Trace a visitor from arrival to a meaningful outcome. What action can they predict? What changes when they act? Can they recognize the consequence and change their mind? Examine the strongest design choice and the weakest assumption. For each, explain the benefit to this audience, its cost and a situation in which your judgment would reverse.

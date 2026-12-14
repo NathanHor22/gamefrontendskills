@@ -67,7 +67,7 @@ For a comparison of visual directions, build each candidate as a static mock of 
 Create a fresh directory in the system temporary folder for the draft HTML and CSS. Start from
 `templates/tokens.css` and the matching template in the temporary skill.
 
-For a gameplay-led opening or page redesign, [specify the visitor journey](build.md#specify-the-visitor-journey) and build its first complete action. Give the same acceptance criteria and route to Unslop and the critic. If the user requests a plan first, present it and wait before editing.
+For a gameplay-led opening or page redesign, run the [creative-direction concept gate](../creative-direction.md#the-orchestrator-owns-the-final-cut) on the proposed change. Set the whole frame and motion score within the requested scope. Then [specify the visitor journey](build.md#specify-the-visitor-journey) and build its first complete action. Give the same acceptance criteria and route to Unslop and the critic. If the user requests a plan first, present it and wait before editing.
 
 When comparing candidates, capture them together.
 
@@ -98,7 +98,7 @@ Fix every `fail`, consider every `warn`, and **look at the strips** (`states-str
 `exit-strip.png`) to judge the art itself; the script checks behaviour, not taste. Repeat until clean or
 until 3 rounds, then report what remains. See [verify.md](verify.md).
 
-For a game-led opening or page, [verify the visitor journey](verify.md#verify-the-visitor-journey) as well. If the approved game-derived action or result is missing, repair it before completing the redesign.
+For a game-led opening or page, [verify the visitor journey and rendered cut](verify.md#verify-the-visitor-journey). Apply the [first-build and rendered gates](../creative-direction.md#the-orchestrator-owns-the-final-cut), replay corrections and record any open veto within the review limit.
 
 ## 8. Report
 

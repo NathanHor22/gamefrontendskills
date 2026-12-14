@@ -68,6 +68,8 @@ a fixed row of choices (`persona-5-royal-opening-study`), and *Gran Turismo* on 
 from a car to its shelf grid (`gran-turismo-psp-opening-study`). If another reference matters,
 request that bundled study by name or identify the nearest studied analogue.
 
+Before layout, use [creative direction](references/creative-direction.md) to commit to one promise earned by a real action, a reveal proven by the owner's material and a specific consequence worth remembering. Compare two game-backed concepts where the bundle supports them. Record the whole first frame, the controls' relationship to the scene and the motion score through return and interruption. In chat this can fit in one compact handoff.
+
 ## Pick the workflow
 
 | The user wants… | Follow |
@@ -120,7 +122,7 @@ For a game-led experience, give the [game design philosopher](agents/game-design
 relevant bundled studies. For an explicit research request, include the supplied sources instead.
 Pass its findings to the [gameplay web designer](agents/gameplay-web-designer.md). On builds and redesigns,
 invoke the [Unslop agent](agents/unslop.md) at the first working screen and again when the destination or a shared control changes. Give it the visitor task and files it can repair. Use the [art-direction review](references/art-direction-review.md) to check whether the visitor can experience the detail the owner cares about. Integrate the fixes before reusing that surface.
-Ask the [design critic](agents/game-design-critic.md) to challenge the direction or play the built journey. Resolve and retest its strongest objection. Use the relevant role alone for a research-only, transfer-only or review request.
+Ask the [design critic](agents/game-design-critic.md) to challenge the direction or play the built journey. As orchestrator, apply the [final-cut gates](references/creative-direction.md#the-orchestrator-owns-the-final-cut) at concept, first working journey and rendered review. Own the verdict, correction and retest. Use the relevant role alone for a research-only, transfer-only or review request.
 When delegation is available, give each role's prompt and the absolute skill path to a separate general subagent. Otherwise perform the same passes inline at those milestones and identify the self-review.
 
 ## Tools
@@ -166,6 +168,8 @@ judging the art is your job.
 - **Working code:** [Print Room](templates/print-room.html) demonstrates a playable 3D workshop and a local
   PNG export. The [component templates](templates/) cover buttons, navigation, a selector and an overlay.
   Translate the applicable behavior into the project's stack.
+- **3D models, physics and performance:** [workflows/model.md](references/workflows/model.md) builds a missing model
+  as a game team would (mesh, UVs, textures, materials, LODs, collision), then budgets and verifies the scene.
 - **Evidence:** [research/findings.md](references/research/findings.md) (synthesis) and
   [research/catalog.md](references/research/catalog.md) (every observation by screen type and game).
 - **Example answer:** [examples/worked-example.md](examples/worked-example.md).

@@ -1,0 +1,924 @@
+[
+  {
+    "id": "interlocking-launch",
+    "title": "Interlocking setup and launch plates",
+    "category": "button",
+    "direction": "technical",
+    "space": [
+      "rail",
+      "wide"
+    ],
+    "tags": [
+      "configure",
+      "launch",
+      "start",
+      "mode",
+      "deployment"
+    ],
+    "evidence": [
+      "hok-interlocking-mode-start"
+    ],
+    "build": "Place a notched mode control beside a separate pointed launch button at the artwork edge. Keep mode and launch as independent actions and show the current mode inside its control.",
+    "avoid": "Skip the shared silhouette when the controls must stack or their labels cannot fit without clipping.",
+    "renderTest": "At wide and narrow widths, tab through mode and launch, then change the mode with touch and confirm that it never launches."
+  },
+  {
+    "id": "rail-medallion",
+    "title": "Rail-breaking primary medallion",
+    "category": "button",
+    "direction": "ceremonial",
+    "space": [
+      "rail",
+      "wide"
+    ],
+    "tags": [
+      "play",
+      "launch",
+      "lobby",
+      "primary",
+      "action"
+    ],
+    "evidence": [
+      "wild-rift-play-medallion"
+    ],
+    "build": "Reserve a circular bay in a thin utility rail. Let rings cross the rail edge while the hit target and focus ring stay stable. Attach the mode selector as a separately labeled plate.",
+    "avoid": "Avoid sticky placement where the medallion would cover content or collide with device safe areas.",
+    "renderTest": "At browser zoom and with touch, verify both targets activate independently and the rings leave every utility accessible."
+  },
+  {
+    "id": "bracketed-active-plate",
+    "title": "Bracketed active command plate",
+    "category": "selection",
+    "direction": "technical",
+    "space": [
+      "overlay",
+      "spatial"
+    ],
+    "tags": [
+      "inventory",
+      "command",
+      "radial",
+      "sparse",
+      "instrument"
+    ],
+    "evidence": [
+      "alien-isolation-radial-anatomy"
+    ],
+    "build": "Place sparse label brackets around a center and fill only the active plate. Put resource counts next to labels. Offer an ordinary list when the radial labels cannot fit.",
+    "avoid": "The still establishes anatomy. It cannot establish a sweep, hover behavior, or a radial input mapping.",
+    "renderTest": "Open with keyboard and touch. Check that long labels fit, selected state survives blur, and Escape returns focus."
+  },
+  {
+    "id": "clipped-tile-cursor",
+    "title": "Clipped tiles with an external cursor",
+    "category": "selection",
+    "direction": "kinetic",
+    "space": [
+      "grid",
+      "wide",
+      "compact"
+    ],
+    "tags": [
+      "grid",
+      "module",
+      "category",
+      "cursor",
+      "icon"
+    ],
+    "evidence": [
+      "sf6-cut-corner-grid-and-separate-cursor"
+    ],
+    "build": "Clip a decorative plate inside each named control and put the current-state bar outside it. Reserve a gutter for the bar and a separate focus outline.",
+    "avoid": "Avoid the cut if it obscures the label or if outside art would be clipped by a scrolling cell.",
+    "renderTest": "At a narrow viewport and at zoom, distinguish current from focus and verify that the first column never clips its cursor."
+  },
+  {
+    "id": "hand-lettered-emphasis",
+    "title": "Hand-lettered row emphasis",
+    "category": "button",
+    "direction": "intimate",
+    "space": [
+      "column",
+      "compact"
+    ],
+    "tags": [
+      "menu",
+      "hover",
+      "lettering",
+      "episode"
+    ],
+    "evidence": [
+      "lis-pc-handwritten-menu-hover"
+    ],
+    "build": "Keep labels live and scale a display layer within a fixed-height row. Leave a persistent focus mark that also works when scaling is suppressed.",
+    "avoid": "Avoid highly condensed translations and avoid treating pointer hover as commitment.",
+    "renderTest": "Sweep the pointer quickly across rows, then tab and tap. Verify that row positions never shift and one tap activates."
+  },
+  {
+    "id": "arrowhead-category",
+    "title": "Arrowhead category row",
+    "category": "selection",
+    "direction": "technical",
+    "space": [
+      "column",
+      "compact"
+    ],
+    "tags": [
+      "filter",
+      "shop",
+      "category",
+      "navigation"
+    ],
+    "evidence": [
+      "mlbb-hero-shop-active-arrow"
+    ],
+    "build": "Extend a separate active plate into a pointed edge and keep every label aligned on one baseline. Set a semantic current/selected state and reserve room for the point.",
+    "avoid": "Use a contained plate when the neighboring area must remain entirely unobscured.",
+    "renderTest": "Switch categories using touch and keyboard. Check that active state remains evident in forced colors and after focus moves."
+  },
+  {
+    "id": "medallion-build-tree",
+    "title": "Medallions linked to a detail tree",
+    "category": "selection",
+    "direction": "technical",
+    "space": [
+      "grid",
+      "split"
+    ],
+    "tags": [
+      "equipment",
+      "shop",
+      "inventory",
+      "upgrade",
+      "dependency"
+    ],
+    "evidence": [
+      "mlbb-shop-circular-selection"
+    ],
+    "build": "Use labeled art discs and a separate selected ring. Sync a dependency pane to the selected item and support a stacked layout with explicit prerequisite labels.",
+    "avoid": "Avoid unlabeled discs for visually similar items or trees that communicate solely through connecting strokes.",
+    "renderTest": "Choose near-identical items at phone width and verify names, selected ring and prerequisites agree."
+  },
+  {
+    "id": "marker-and-contrast-dialogue",
+    "title": "Dialogue with an independent choice marker",
+    "category": "selection",
+    "direction": "intimate",
+    "space": [
+      "overlay",
+      "corner"
+    ],
+    "tags": [
+      "dialogue",
+      "narrative",
+      "reply",
+      "consequence"
+    ],
+    "evidence": [
+      "ff16-scene-dialogue-choice"
+    ],
+    "build": "Anchor a short choice list in scene negative space. Pair a filled active row with a marker outside it, and collapse the choice area below the scene if the portrait and controls compete.",
+    "avoid": "A single still establishes position and visible contrast. Branch behavior and animation require separate evidence.",
+    "renderTest": "Check reading order, four lines of translated copy, a touch selection and focus after the resulting branch."
+  },
+  {
+    "id": "diamond-team-bank",
+    "title": "Diamond portrait bank with separate team slots",
+    "category": "selection",
+    "direction": "kinetic",
+    "space": [
+      "grid",
+      "split",
+      "wide"
+    ],
+    "tags": [
+      "roster",
+      "team",
+      "fighter",
+      "character",
+      "select"
+    ],
+    "evidence": [
+      "cvs2-diamond-roster-team-slots"
+    ],
+    "build": "Keep the portrait bank, a large named preview and committed team slots independent. Put diamond masks inside ordinary controls and preserve a predictable navigation order.",
+    "avoid": "Avoid a diagonal bank when portrait recognition is weak or a small screen cannot keep the current team discoverable.",
+    "renderTest": "Navigate, preview, confirm and undo a team member using keyboard and tap. Switching the preview must leave committed slots intact."
+  },
+  {
+    "id": "map-list-pin",
+    "title": "Synchronized list and map pin",
+    "category": "selection",
+    "direction": "technical",
+    "space": [
+      "split",
+      "overlay"
+    ],
+    "tags": [
+      "map",
+      "location",
+      "travel",
+      "destination"
+    ],
+    "evidence": [
+      "p3r-map-select-list"
+    ],
+    "build": "Keep a labeled location list and give the current place a larger pin. Map highlights mirror list selection, and the list stays usable without the visual map.",
+    "avoid": "Avoid requiring map precision for actions or duplicating the entire list in the tab order.",
+    "renderTest": "Select by keyboard and touch at narrow width, then verify the row, pin and detail identify the same place."
+  },
+  {
+    "id": "returning-action-stack",
+    "title": "Illustrated menu with returning action",
+    "category": "menu",
+    "direction": "kinetic",
+    "space": [
+      "column",
+      "overlay"
+    ],
+    "tags": [
+      "resume",
+      "continue",
+      "new",
+      "save",
+      "menu"
+    ],
+    "evidence": [
+      "hi-fi-rush-returning-anatomy"
+    ],
+    "build": "Reserve enough illustrated stack height for Resume and New. Add Resume after save discovery and keep the first focused row stable while data settles.",
+    "avoid": "Avoid shifting focus or turning a failed save lookup into a destructive new-session command.",
+    "renderTest": "Reload with and without a save, including slow discovery. Verify reliable initial focus, an explicit empty state and recovery."
+  },
+  {
+    "id": "route-proof-sheet",
+    "title": "Map and projecting route confirmation sheet",
+    "category": "menu",
+    "direction": "print",
+    "space": [
+      "split",
+      "overlay"
+    ],
+    "tags": [
+      "route",
+      "map",
+      "confirm",
+      "planning",
+      "path"
+    ],
+    "evidence": [
+      "tokon-route-proof"
+    ],
+    "build": "Pair an inspectable route map with a readable confirmation sheet. Clip the decorative backing only. Place route, cost and confirm controls in normal reading order.",
+    "avoid": "If a route has irreversible consequences, include the consequences before commitment. The image establishes layout only.",
+    "renderTest": "At narrow width with a long route name, verify that confirm and cancel remain visible and focus returns to the route."
+  },
+  {
+    "id": "node-brief",
+    "title": "A destination brief anchored to its node",
+    "category": "scene",
+    "direction": "technical",
+    "space": [
+      "spatial",
+      "wide"
+    ],
+    "tags": [
+      "mission",
+      "chart",
+      "node",
+      "deployment",
+      "destination"
+    ],
+    "evidence": [
+      "wf-desdemona-node-brief"
+    ],
+    "build": "Anchor a preview to the selected node and put mission type, faction, difficulty and requirements in a predictable order. Use a separate list or sheet for crowded charts.",
+    "avoid": "Keep nearby destinations named. Never let a brief overlap the current node or demand precise pointing to remain open.",
+    "renderTest": "Select at opposite chart edges on wide and mobile layouts. Verify that neighboring destinations and the close action stay reachable."
+  },
+  {
+    "id": "inline-loadout",
+    "title": "Inline loadout beside the route",
+    "category": "menu",
+    "direction": "technical",
+    "space": [
+      "split",
+      "overlay"
+    ],
+    "tags": [
+      "loadout",
+      "equipment",
+      "configure",
+      "deployment",
+      "mission"
+    ],
+    "evidence": [
+      "wf-navigation-inline-loadout"
+    ],
+    "build": "Open a compact configuration panel beside its owning equipment control while maintaining route context. Mark the active configuration persistently and retain the route selection through changes.",
+    "avoid": "Use an inline disclosure below the owner at narrow widths. Avoid accidental mission changes when editing equipment.",
+    "renderTest": "Open, change and close loadout with keyboard and touch. Verify focus returns to its owner and selected mission persists."
+  },
+  {
+    "id": "shared-deployment-board",
+    "title": "Deployment board with separate shared and personal state",
+    "category": "scene",
+    "direction": "technical",
+    "space": [
+      "grid",
+      "wide"
+    ],
+    "tags": [
+      "mission",
+      "deployment",
+      "squad",
+      "countdown",
+      "modifier"
+    ],
+    "evidence": [
+      "wf-icebind-squad-deployment"
+    ],
+    "build": "Repeat mission facts in identical order. Attach participant marks to their chosen destination and give shared timing and personal modifiers distinct labeled regions.",
+    "avoid": "A still does not establish voting, readiness or timer behavior. Avoid deriving any from the screenshot.",
+    "renderTest": "With simulated asynchronous updates, check that participant changes preserve focus and that the clock remains distinct from personal state."
+  },
+  {
+    "id": "perched-idle-scene",
+    "title": "Fixed title and isolated subject idle",
+    "category": "scene",
+    "direction": "intimate",
+    "space": [
+      "split",
+      "wide"
+    ],
+    "tags": [
+      "title",
+      "landing",
+      "skyline",
+      "idle",
+      "composition"
+    ],
+    "evidence": [
+      "spiderman-ps4-perch-title-idle"
+    ],
+    "build": "Reserve quiet negative space for heading and action. Keep the subject on an independent layer so an optional small idle action leaves the title and affordance steady.",
+    "avoid": "If responsive cropping removes the quiet area, flow the title outside the image. Use one authored still under reduced motion.",
+    "renderTest": "At wide and portrait widths inspect heading contrast and verify that idle does not move the actionable layer."
+  },
+  {
+    "id": "squared-journal-camera",
+    "title": "Oblique object settling into reading plane",
+    "category": "camera",
+    "direction": "archival",
+    "space": [
+      "wide",
+      "overlay"
+    ],
+    "tags": [
+      "journal",
+      "reading",
+      "object",
+      "camera",
+      "zoom"
+    ],
+    "evidence": [
+      "indy-staff-psp-journal"
+    ],
+    "build": "Use a short optional perspective transition from angled cover to squared spread. Render real text in the final plane and expose reading content immediately on reduced motion.",
+    "avoid": "Use a direct cut for rapid page turns. Avoid warped body text and interaction while the reading plane is moving.",
+    "renderTest": "Open and interrupt the transition, then repeat with reduced motion. Verify that the spread and its next/back controls are immediately usable."
+  },
+  {
+    "id": "view-angle-switch",
+    "title": "View-angle change with preserved landmarks",
+    "category": "camera",
+    "direction": "kinetic",
+    "space": [
+      "spatial",
+      "wide"
+    ],
+    "tags": [
+      "camera",
+      "perspective",
+      "view",
+      "occlusion",
+      "rotate"
+    ],
+    "evidence": [
+      "crush-psp-gamebox-controls"
+    ],
+    "build": "Expose discrete viewpoint controls, maintain a visible orientation landmark, and carry the current selection across views. Use a named companion list for occluded targets.",
+    "avoid": "Sampled frames establish two views and changed occlusion. Input triggers and full camera trajectory are unverified.",
+    "renderTest": "Switch views using keyboard, touch and reduced motion. Verify identical selected object and recoverability when it becomes obscured."
+  },
+  {
+    "id": "direction-guide",
+    "title": "Local directional action guide",
+    "category": "gesture",
+    "direction": "technical",
+    "space": [
+      "corner",
+      "overlay"
+    ],
+    "tags": [
+      "gesture",
+      "controller",
+      "directional",
+      "inspect",
+      "jump",
+      "input"
+    ],
+    "evidence": [
+      "gbvsr-world-radial"
+    ],
+    "build": "Put a four-direction hint cluster near the relevant action area. Use names beside symbols and expose the same actions as direct controls for touch and keyboard.",
+    "avoid": "This guide depicts controller mappings. Any swipe binding is a web proposal and should remain optional.",
+    "renderTest": "Use keyboard and touch without gestures, then test any optional swipe against normal scrolling and cancellation."
+  },
+  {
+    "id": "separate-bearing-cues",
+    "title": "Separate temporary target cue and persistent bearing",
+    "category": "motion",
+    "direction": "technical",
+    "space": [
+      "spatial",
+      "corner"
+    ],
+    "tags": [
+      "indicator",
+      "compass",
+      "bearing",
+      "target",
+      "offscreen"
+    ],
+    "evidence": [
+      "spider-man-ps1-rooftop-cues"
+    ],
+    "build": "Keep a fixed bearing marker and optionally project a temporary cue near a newly selected target. Add a readable direction or target name when the marker alone is ambiguous.",
+    "avoid": "Avoid reproducing color cycling and keep orientation usable without movement or color perception.",
+    "renderTest": "Move a target offscreen, then switch twice quickly. Verify the persistent indicator is correct and has a static reduced-motion state."
+  },
+  {
+    "id": "mask-and-row-sweep",
+    "title": "Panel reveal with independent row sweep",
+    "category": "transition",
+    "direction": "kinetic",
+    "space": [
+      "overlay",
+      "wide"
+    ],
+    "tags": [
+      "options",
+      "transition",
+      "wipe",
+      "mask",
+      "settings"
+    ],
+    "evidence": [
+      "tk8-options-mask-and-selection-sweep"
+    ],
+    "build": "Mount final panel and semantic controls immediately. Animate a title mask and selected-row backing on separate decorative layers. Retarget from the current frame on reversal.",
+    "avoid": "Observations establish sampled order. Choose web timing independently and skip decorative travel in reduced motion.",
+    "renderTest": "Open, close and reopen rapidly. Confirm focus returns correctly and reveal state never blocks input or exposes an invisible focus target."
+  },
+  {
+    "id": "preview-layer-handoff",
+    "title": "Figure and portrait handoff over stable roster",
+    "category": "motion",
+    "direction": "kinetic",
+    "space": [
+      "split",
+      "wide"
+    ],
+    "tags": [
+      "preview",
+      "roster",
+      "handoff",
+      "character",
+      "motion"
+    ],
+    "evidence": [
+      "dbfz-preview-handoff-motion"
+    ],
+    "build": "Keep the chooser fixed while foreground subject and supporting portrait change together. Cancel stale image work when selection advances and keep names current immediately.",
+    "avoid": "Keep the previous figure brief and optional. Sampled frames do not establish easing or duration.",
+    "renderTest": "Scrub through choices with slow assets and verify only the latest preview can take over, including under reduced motion."
+  },
+  {
+    "id": "typed-destinations",
+    "title": "Destination surfaces distinguished by lettering",
+    "category": "typography",
+    "direction": "kinetic",
+    "space": [
+      "grid",
+      "wide"
+    ],
+    "tags": [
+      "typography",
+      "modes",
+      "lettering",
+      "destination",
+      "hierarchy"
+    ],
+    "evidence": [
+      "sf6-main-mode-three-typographic-worlds"
+    ],
+    "build": "Give a few top-level destinations distinct display lettering and textures while using one shared semantic label and interaction structure.",
+    "avoid": "Use sparingly. Avoid three competing styles if the brief already establishes a single quiet voice.",
+    "renderTest": "At 200 percent zoom, with custom fonts blocked and at phone width, check that every destination name is legible and clickable."
+  },
+  {
+    "id": "results-type-registers",
+    "title": "Condensed stats and expressive verdict lettering",
+    "category": "typography",
+    "direction": "technical",
+    "space": [
+      "split",
+      "grid"
+    ],
+    "tags": [
+      "scoreboard",
+      "result",
+      "stats",
+      "typography",
+      "verdict"
+    ],
+    "evidence": [
+      "mlbb-broadcast-result-type"
+    ],
+    "build": "Use condensed live display text for names and tabular metrics. Reserve expressive lettering for the result word and maintain semantic headings and table relationships.",
+    "avoid": "Use wrapping or a stacked comparison when there is insufficient width for two mirrored scoreboards.",
+    "renderTest": "Compare long names and unequal score lengths on mobile and with a screen reader. Verify each metric retains team and column context."
+  },
+  {
+    "id": "stamp-rail",
+    "title": "Mechanical stamp on a document track",
+    "category": "material",
+    "direction": "archival",
+    "space": [
+      "overlay",
+      "wide"
+    ],
+    "tags": [
+      "material",
+      "physics",
+      "stamp",
+      "document",
+      "approve",
+      "reject"
+    ],
+    "evidence": [
+      "papers-please-stamp-anatomy"
+    ],
+    "build": "Separate an anchored rail, tactile stamp heads and paper. Use optional short downstroke, contact and return poses, while the decision is recorded by the actual control.",
+    "avoid": "The still supports geometry and layering. Force, timing and collision are web proposals. Keep confirm and reject explicit.",
+    "renderTest": "Press with keys and touch, cancel away and trigger rapidly. Verify one semantic result per activation and an immediate reduced-motion mark."
+  },
+  {
+    "id": "expanded-comic-chapter",
+    "title": "Comic spine navigation with expanded current cover",
+    "category": "narrative",
+    "direction": "print",
+    "space": [
+      "grid",
+      "wide"
+    ],
+    "tags": [
+      "chapter",
+      "comic",
+      "episode",
+      "story",
+      "progress"
+    ],
+    "evidence": [
+      "tokon-comic-spines"
+    ],
+    "build": "Use vertical cover spines for neighboring chapters and give the current chapter a readable full title, progress summary and primary action. On narrow screens, stack labeled chapter controls.",
+    "avoid": "Avoid vertical-only labels and preserve direct access to previous chapters. Separate progress from decorative stamps.",
+    "renderTest": "Check reading order and revisiting a completed chapter by keyboard, then test narrow layout with long episode names."
+  },
+  {
+    "id": "loading-status-gate",
+    "title": "Explicit loading state before save options",
+    "category": "performance",
+    "direction": "technical",
+    "space": [
+      "column",
+      "overlay"
+    ],
+    "tags": [
+      "loading",
+      "slow",
+      "network",
+      "async",
+      "save",
+      "status"
+    ],
+    "evidence": [
+      "arkham-knight-title-to-occupied-save"
+    ],
+    "build": "Keep a stable scene or lightweight placeholder while readiness checks run. Announce status discreetly, defer unavailable actions, and replace status with a stable list when ready.",
+    "avoid": "Provide retry or exit when a check fails. Sampled footage establishes sequence and visible status only.",
+    "renderTest": "Throttle CPU and network, fail the readiness request and verify retry, persistent status and zero accidental focus moves."
+  },
+  {
+    "id": "footprint-progress",
+    "title": "Static additions on a themed loading surface",
+    "category": "performance",
+    "direction": "intimate",
+    "space": [
+      "compact",
+      "corner"
+    ],
+    "tags": [
+      "loading",
+      "staged",
+      "progress",
+      "wait",
+      "status"
+    ],
+    "evidence": [
+      "sh2r-footprints"
+    ],
+    "build": "Place a few low-cost static marks as real phases complete. Keep a live text status available and reserve mark positions from the start.",
+    "avoid": "Use indeterminate text when phases are unknown. Avoid regularly ticking fake progress or repeatedly announcing unchanged status.",
+    "renderTest": "Pause or fail a loading phase, verify progress never advances on a timer, and validate reduced-motion rendering."
+  },
+  {
+    "id": "training-current-line",
+    "title": "Detached marker for a current training step",
+    "category": "narrative",
+    "direction": "print",
+    "space": [
+      "column",
+      "corner"
+    ],
+    "tags": [
+      "training",
+      "tutorial",
+      "steps",
+      "progress",
+      "instruction"
+    ],
+    "evidence": [
+      "tokon-training-step-stack"
+    ],
+    "build": "Use a short ledger with completed states, a detachable pointer for the current instruction and a compact next-action label. Keep focus on the control the visitor is practicing.",
+    "avoid": "Avoid forcing a tutorial or encoding progress in yellow alone.",
+    "renderTest": "Complete, repeat and skip steps with touch and keys. Make sure announcements occur once per actual transition."
+  },
+  {
+    "id": "print-detail-reframe",
+    "title": "Print detail with a persistent subject",
+    "category": "button",
+    "direction": "intimate",
+    "space": [
+      "overlay",
+      "split",
+      "compact"
+    ],
+    "tags": [
+      "photo",
+      "photos",
+      "photograph",
+      "photographs",
+      "photography",
+      "photo gallery",
+      "print edition",
+      "contact sheet",
+      "inspect photograph"
+    ],
+    "evidence": [
+      "p3r-social-link-list-to-detail"
+    ],
+    "build": "Give each photograph a labeled detail button. Retain the selected print while its caption, edition and credits replace the index controls. On close, restore the opening button and scroll position.",
+    "avoid": "Keep full-image zoom as a separate control when the detail panel also contains purchasing or edition information.",
+    "renderTest": "Open a print with Enter and tap, move to a second print, then close and verify the image, caption and restored focus identify the same print."
+  },
+  {
+    "id": "benefit-event-poster",
+    "title": "Featured benefit event with a separate RSVP",
+    "category": "button",
+    "direction": "print",
+    "space": [
+      "wide",
+      "column",
+      "compact"
+    ],
+    "tags": [
+      "charity",
+      "fundraiser",
+      "fundraising",
+      "benefit event",
+      "charity event",
+      "donation",
+      "rsvp",
+      "gala",
+      "event registration"
+    ],
+    "evidence": [
+      "forza-horizon-4-playlist-anatomy"
+    ],
+    "build": "Project the featured event poster beyond the schedule tiles. Put a date and availability footer on its face and give RSVP or Donate its own labeled button beside the event details.",
+    "avoid": "Use a plain schedule if visitors need to scan many equally important time slots. Keep the availability marker clear of the button.",
+    "renderTest": "Change dates with a keyboard, RSVP for the selected session, and verify the confirmation names the same event and time at narrow widths."
+  },
+  {
+    "id": "agent-run-receipt",
+    "title": "Agent run button with a persistent result",
+    "category": "button",
+    "direction": "technical",
+    "space": [
+      "rail",
+      "split",
+      "compact"
+    ],
+    "tags": [
+      "agent",
+      "agents",
+      "saas",
+      "automation",
+      "workflow",
+      "run agent",
+      "agent dashboard",
+      "job queue",
+      "run status"
+    ],
+    "evidence": [
+      "warframe-login-to-tribute"
+    ],
+    "build": "Keep Run beside the selected agent configuration. Use the same area for a pending indicator and then a labeled result with a link to the run log. Carry the run ID through retries and associate each response with its run.",
+    "avoid": "Give concurrent runs individual rows when a single status area could appear to belong to a different agent.",
+    "renderTest": "Start a run, try repeated activation, then change the selected agent before the response arrives. Verify the result stays with the original run and failure exposes a retry."
+  },
+  {
+    "id": "vehicle-part-attention",
+    "title": "Vehicle inspection focus ring and attention flag",
+    "category": "selection",
+    "direction": "technical",
+    "space": [
+      "spatial",
+      "split",
+      "compact"
+    ],
+    "tags": [
+      "automotive",
+      "vehicle",
+      "car",
+      "inspection station",
+      "automotive inspection",
+      "vehicle inspection",
+      "inspect vehicle",
+      "car inspection",
+      "repair bench",
+      "defect",
+      "damage",
+      "vin"
+    ],
+    "evidence": [
+      "gurumin-a-monstrous-adventure-psp-gamebox-controls"
+    ],
+    "build": "Use a ring to identify the part under inspection and a separate labeled attention flag for unresolved damage. Mirror the current part and findings in a keyboard-accessible checklist.",
+    "avoid": "Keep dense findings in the checklist when overlapping markers would hide the parts.",
+    "renderTest": "Flag a tire, inspect a different part and return by checklist. The tire keeps its issue flag while only the part currently being inspected carries the focus ring."
+  },
+  {
+    "id": "song-rail-preview",
+    "title": "Song rail with a separate preview button",
+    "category": "selection",
+    "direction": "kinetic",
+    "space": [
+      "rail",
+      "wide",
+      "compact"
+    ],
+    "tags": [
+      "music",
+      "song",
+      "songs",
+      "track",
+      "tracks",
+      "playlist",
+      "song selection",
+      "music selection",
+      "select music",
+      "music preview",
+      "choose track"
+    ],
+    "evidence": [
+      "taiko-dnf-song-anatomy"
+    ],
+    "build": "Expand one song in the rail and put artist, duration and a labeled Preview button inside it. Offer a separate Choose action. For the web build, start a user-initiated audio sample and expose Pause with a persistent playing label.",
+    "avoid": "Keep browsing silent and preserve independent volume control when visitors are selecting in a shared space.",
+    "renderTest": "Step across tracks silently, start and pause a preview, then choose a different track. Verify only one sample plays and the chosen track has its own confirmation."
+  },
+  {
+    "id": "order-ledger-review",
+    "title": "Restaurant order review with distinct totals",
+    "category": "button",
+    "direction": "print",
+    "space": [
+      "column",
+      "split",
+      "compact"
+    ],
+    "tags": [
+      "restaurant",
+      "orders",
+      "food",
+      "takeout",
+      "restaurant order",
+      "place order",
+      "kitchen ticket",
+      "order review",
+      "meal checkout"
+    ],
+    "evidence": [
+      "papers-please-night-anatomy"
+    ],
+    "build": "Use a receipt-style ledger with quantities and prices aligned in separate columns. Visually distinguish line items, adjustments and total. Put Place order below the total and show the kitchen ticket number on success.",
+    "avoid": "Use an editable basket upstream when reviewers need to change complex modifiers or remove several items.",
+    "renderTest": "Change quantity and a modifier, verify the total, and submit once. On failure, keep the editable order. On success, show its unique ticket and final total."
+  },
+  {
+    "id": "illustrated-game-picker",
+    "title": "Illustrated game picker with a projecting panel",
+    "category": "selection",
+    "direction": "kinetic",
+    "space": [
+      "wide",
+      "rail",
+      "compact"
+    ],
+    "tags": [
+      "arcade",
+      "minigame",
+      "minigames",
+      "game picker",
+      "game selection",
+      "select a game",
+      "pick a game",
+      "choose a game",
+      "game library",
+      "expressive game selection"
+    ],
+    "evidence": [
+      "taiko-dnf-mode-anatomy"
+    ],
+    "build": "Give the selected game its own illustrated face and description shelf. Keep neighboring choices compact, reserve room for art to project outside the face, and place Play on a stable control.",
+    "avoid": "Use compact uniform rows if most visitors need fast comparison by platform or player count.",
+    "renderTest": "Sweep focus across three games with arrows, reverse direction, and activate Play. The artwork can change shape while the selected title and activation target stay aligned."
+  },
+  {
+    "id": "spring-launch-accent",
+    "title": "Spring accent beside a fixed launch button",
+    "category": "button",
+    "direction": "kinetic",
+    "space": [
+      "wide",
+      "corner",
+      "compact"
+    ],
+    "tags": [
+      "bounce",
+      "spring",
+      "physics",
+      "spring button",
+      "bouncy button",
+      "launch animation",
+      "play button",
+      "mascot"
+    ],
+    "evidence": [
+      "locoroco-psp-opening-study"
+    ],
+    "build": "Let a mascot bounce beside a stable Continue or Start control. As an original interaction, give the accent a brief damped rebound on activation and cancel it on navigation. Show a static accent in reduced motion.",
+    "avoid": "Keep the hit area and readable label fixed while the accent moves.",
+    "renderTest": "Activate twice rapidly and check that the button dispatches once per accepted action, the decoration settles, and reduced motion preserves the action state."
+  },
+  {
+    "id": "sound-bearing-sector",
+    "title": "Sound direction sector with a text readout",
+    "category": "selection",
+    "direction": "technical",
+    "space": [
+      "corner",
+      "compact"
+    ],
+    "tags": [
+      "sound bearing",
+      "sound direction",
+      "audio indicator",
+      "spatial audio",
+      "sound source",
+      "directional sound",
+      "audio direction"
+    ],
+    "evidence": [
+      "peace-walker-surround-sector"
+    ],
+    "build": "Use a sector to indicate the bearing of a sound source and pair it with a direction and distance label. Derive both from the same source data. Provide a named selector when listeners can switch sources.",
+    "avoid": "Hide distance when the source provides bearing alone. Keep text available when audio is muted.",
+    "renderTest": "Switch between two sources and rotate the reference view. Verify the sector and text agree at the north crossing and remain usable with audio muted."
+  }
+]

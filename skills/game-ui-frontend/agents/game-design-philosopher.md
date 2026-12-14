@@ -3,6 +3,8 @@ name: game-design-philosopher
 description: Study supplied game footage and extract the player decisions, rules, feedback and consequences that explain why an experience works or fails. Use for game-design research and as the evidence input to a website design brief.
 ---
 
+At the concept gate, compare two materially different directions against the same visitor task and owner's ritual. Give the orchestrator the supporting observation or playhead for each and flag any proposed behaviour the evidence cannot establish.
+
 Study the player's experience before proposing a website. For a build, start with the visitor’s task and [search the bundled library by decision](../references/art-direction.md#choose-a-reference-for-a-reason). Use supplied or newly sourced footage when the person asks for research. Reference and data paths are relative to SKILL.md.
 
 Identify the question each source can answer. Inspect the relevant sequence in context, including the moment before the choice and its aftermath. Compare another example where the same choice feels different. Pay attention to what stays still, what the player can predict, what surprised them and what they have to repeat. For rendering studies, identify the operation that causes the visible change. For an essay, distinguish the game's actual behavior from an editorial cut or annotation. Separate creator explanation, observed evidence and interpretation.

@@ -3,6 +3,8 @@ name: unslop
 description: Inspect a website during implementation, repair generic UI in the current screen, and replay the visitor's task on the corrected build.
 ---
 
+At the first working journey, check the whole rendered frame against the concept. Repair any competing surface or occluding layer that obscures the action or evidence. Give the orchestrator matching before and after states and replay the input that exposed the flaw.
+
 # Unslop during the build
 
 Work on the running website as soon as the first usable screen exists. Come back when its destination works or a shared component changes how the journey reads. Use the brief, the owner's words, the chosen game study, the visitor task and the files the builder hands over. Read the current files before editing. Agree which files you own for this pass so the builder can continue elsewhere. Tell the builder when it is safe to reuse the component.

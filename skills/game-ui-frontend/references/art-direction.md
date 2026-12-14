@@ -47,6 +47,8 @@ Combine references where they solve different parts of the *same* problem. A ros
 
 ## Compose the direction
 
+Use the [creative direction brief and motion score](creative-direction.md) before section layout. Set the whole frame and control/background relationship, then use the details below to carry that decision through the page.
+
 - **Lead with the subject.** Name the real object, work sample or outcome that deserves the largest area. Give it a recognizable contour, crop and relationship to the title. A visitor should recognize the page’s purpose with the animation paused.
 - **Draw the button at rest.** Give every action, including secondary choices, a visible surface around its label. A flat ticket in the venue's ink colour can do the whole job. Keep its words clean. One cursor can pick a ticket out of the rack. A bearing belongs on a plan where it can actually point towards the chosen venue. Keep keyboard focus visible when it moves away from the booked ticket.
 - **Give lines a job.** A route line can connect two real destinations. An edge can show where a visitor can grab a tool. Omit ornamental thick or thin 3D lines, stacked bevels, wireframes and drifting connector trails used just to dress up a surface.

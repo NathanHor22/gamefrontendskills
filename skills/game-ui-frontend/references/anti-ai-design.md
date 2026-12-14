@@ -13,6 +13,8 @@ Charles Liu's 28-second reel calls out twenty recurring website design habits. T
 
 **Try the cut.** On a photographer's board, remove the genre pill, section number, faded subtitle and border around the description. Keep the print, its name and the shaped **Inspect print** control. Open a photograph, inspect a detail, and return to the same peg by keyboard or touch. If removing a detail loses authorship, location, price, state or a way to act, restore that information where the visitor needs it. Use the same test on secondary screens.
 
+For an example of turning a brand's print materials into a usable control, see how a record sleeve and cue sheet inform the [coastal label's take selector](research/studio-decisions.md#proposed-direction-for-a-coastal-record-label).
+
 ## Keep the owner's voice
 
 Read the owner's brief, approved copy and examples before drafting. Find the words they use for the work, who they want to reach and one detail they care enough to point out. Let those choices shape the route through the site. A solo maker can speak in the first person. A client describing a museum project may be commissioning a site that speaks for the museum. Use the intended speaker. The README's jokes and the game's vocabulary belong to their own authors.

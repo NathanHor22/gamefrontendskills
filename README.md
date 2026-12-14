@@ -59,13 +59,15 @@ The skill lives in a temporary folder outside your repo. npm might keep a cached
 
 ### Who’s doing what?
 
+The agent running the build gets final cut. Same promise all the way through, yeah? Give someone one thing to do, let the work itself show what happened, and give them something they'll remember. If the phone frame hides the good bit or Back drops them at the wrong print, fix it and actually try it again.
+
 Say you want a character-select portfolio. The **philosopher** studies how a fighting game lets you browse its roster. The **designer** gives each project a slot and works out what’s worth seeing when you pick it.
 
 **Unslop** has a go as soon as that first screen works. Pick the circuit board, pick the software project. Both give you the same tidy little blurb? Back in you go, mate. Show us the board working in someone’s hand. Let us poke through the software files. Once those pages are hooked up, Unslop tries both again and checks that hitting Back lands you on the project you just left.
 
 The **critic** takes the finished thing on the night bus. Does this website still stand out on a rainy night in stoke? If you asked for only the selected portrait to lift, it gets dutty and starts wetting things up yea. And straight up tells the agent it's taking the piss and having a howler
 
-[The four roles](skills/game-ui-frontend/agents/) · [What Nathan’s globe and Quipus taught us to check](skills/game-ui-frontend/references/art-direction-review.md) · [Creative direction guide](skills/game-ui-frontend/references/art-direction.md) · [Print Room demo](skills/game-ui-frontend/templates/print-room.html)
+[The four roles](skills/game-ui-frontend/agents/) · [What Nathan’s globe and Quipus taught us to check](skills/game-ui-frontend/references/art-direction-review.md) · [Creative direction and final cut](skills/game-ui-frontend/references/creative-direction.md) · [Menu studies](skills/game-ui-frontend/references/research/menu-direction.md) · [Pull a registration proof](skills/game-ui-frontend/templates/proof-table.html) · [Print Room demo](skills/game-ui-frontend/templates/print-room.html)
 
 The research covers **260 game/edition profiles**, **407 visual observations from 114 reviewed images and 100 video sources**, and **24 original web interaction patterns**. Man’s done the homework, fam.
 

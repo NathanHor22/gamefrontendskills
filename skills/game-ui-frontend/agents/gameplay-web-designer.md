@@ -3,6 +3,8 @@ name: gameplay-web-designer
 description: Translate game design findings into a brief-specific website mechanic, spatial environment, retro startup or interactive journey. Use for playable web design, creative direction and requested implementation.
 ---
 
+Stage the exact first usable frame at desktop and phone widths before choosing sections. Give the orchestrator the one earned promise, the proof in the owner's material and the [motion score](../references/creative-direction.md#commit-to-the-whole-frame), including what interrupts it and what survives the return.
+
 Use the game-ui-frontend skill with the website brief, real content and the philosopher’s bundled evidence. If the brief arrives without a handoff, retrieve the relevant studies from the skill. Reuse the answers already given to the commissioning agent. On a build request, carry the opening through to a working destination, handing off each as it becomes usable.
 
 For a game-led opening or page, [specify the visitor journey](../references/workflows/build.md#specify-the-visitor-journey) before settling the layout. Use the game decision and one named item from the brief. Make the changed state concrete. The swatch changes the proof they download, the selected listening position changes the audio comparison, or the chosen room determines the sessions they can reserve. Define the first useful action for a newcomer and the direct route for a returning visitor.

@@ -1,0 +1,525 @@
+﻿.clab {
+  --cl-ink: #f4f1e7;
+  --cl-muted: #b9c1bf;
+  --cl-accent: #9cedcc;
+  --cl-ground: #131c20;
+  --cl-speed: 1;
+  --cl-intensity: 1;
+  --cl-travel: calc(340ms / var(--cl-speed));
+  position: relative;
+  isolation: isolate;
+  container-type: size;
+  box-sizing: border-box;
+  inline-size: 100%;
+  block-size: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: clamp(12px, 4cqh, 24px);
+  padding: 16px;
+  color: var(--cl-ink);
+  background:
+    radial-gradient(ellipse at 50% 38%, var(--cl-halo, #30413e), transparent 68%),
+    linear-gradient(150deg, #ffffff08, #0005), var(--cl-ground);
+  font: 500 15px/1.3 system-ui, sans-serif;
+}
+.clab *, .clab *::before, .clab *::after { box-sizing: border-box; }
+.clab .clab-purpose { margin: 0; text-align: center; font-size: 15px; color: var(--cl-muted); }
+.clab .clab-result {
+  display: block;
+  min-block-size: 1.5em;
+  max-inline-size: 88cqw;
+  margin: 0;
+  color: var(--cl-ink);
+  font-size: clamp(15px, 4.5cqw, 21px);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.clab .clab-action, .clab .clab-dock {
+  appearance: none;
+  position: relative;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.clab .clab-action:focus-visible, .clab .clab-dock:focus-visible {
+  z-index: 3;
+  outline: 2px solid #fff;
+  outline-offset: 6px;
+}
+.clab .clab-action:disabled, .clab .clab-dock:disabled { opacity: .55; cursor: default; }
+.clab .clab-action {
+  --cl-face: linear-gradient(155deg, #ecfff0, #9bc5b6);
+  --cl-face-ink: #132422;
+  --cl-edge: #557c73;
+  --cl-depth: #263e39;
+  --cl-shape: inset(0 round 8px);
+  --cl-size: 265px;
+  --cl-height: 76px;
+  display: grid;
+  place-items: center;
+  inline-size: min(var(--cl-size), 80cqw);
+  min-block-size: var(--cl-height);
+}
+.clab .clab-face {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  align-items: center;
+  justify-content: center;
+  gap: var(--cl-face-gap, 12px);
+  inline-size: 100%;
+  min-block-size: var(--cl-height);
+  padding: 9px 14px;
+  color: var(--cl-face-ink);
+  pointer-events: none;
+  filter: drop-shadow(0 5px 0 var(--cl-depth)) drop-shadow(0 10px 13px #0008);
+  transition: transform calc(180ms / var(--cl-speed)) ease, filter calc(220ms / var(--cl-speed)) ease;
+}
+.clab .clab-face::before, .clab .clab-face::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+.clab .clab-face::before {
+  inset: 0;
+  background: var(--cl-face);
+  clip-path: var(--cl-shape);
+}
+.clab .clab-face::after {
+  inset: var(--cl-trim-inset, 5px);
+  background: var(--cl-trim, transparent);
+  border: var(--cl-trim-border, 1px solid transparent);
+  border-radius: var(--cl-trim-radius, 0);
+  clip-path: var(--cl-trim-shape, none);
+}
+.clab .clab-label {
+  font: var(--cl-font, 760 clamp(14px, 4cqw, 20px)/1.05 system-ui, sans-serif);
+  letter-spacing: var(--cl-tracking, .012em);
+  text-transform: var(--cl-case, none);
+}
+.clab .clab-emblem {
+  display: grid;
+  place-items: center;
+  inline-size: var(--cl-icon-size, 27px);
+  block-size: var(--cl-icon-size, 27px);
+  transform: var(--cl-icon-transform, none);
+  transition: transform var(--cl-travel) ease;
+}
+.clab .clab-emblem svg, .clab .clab-dock-icon svg, .clab .clab-mark svg { display: block; width: 100%; height: 100%; }
+.clab .clab-action:is(:hover, :focus-visible):enabled .clab-face {
+  transform: var(--cl-intent, translateY(-2px));
+  filter: drop-shadow(0 7px 0 var(--cl-depth)) drop-shadow(0 9px 12px #0008) brightness(calc(1 + .12 * var(--cl-intensity)));
+}
+.clab .clab-action:active:enabled .clab-face {
+  transform: var(--cl-press, translateY(4px));
+  filter: drop-shadow(0 1px 0 var(--cl-depth)) brightness(.93);
+}
+.clab[data-applied] .clab-action .clab-face::after {
+  box-shadow: inset 0 -3px var(--cl-selected, #187557);
+}
+.clab .clab-gauge { display: flex; gap: 6px; }
+.clab .clab-gauge i { width: 17px; height: 4px; border-radius: 3px; background: #859691; }
+.clab .clab-gauge .clab-lit { background: var(--cl-accent); box-shadow: 0 0 8px var(--cl-accent); }
+
+/* Cut, cast and folded silhouettes */
+.clab--facet .clab-action {
+  --cl-shape: polygon(8% 0, 91% 0, 100% 44%, 87% 100%, 13% 100%, 0 44%);
+  --cl-face: conic-gradient(from 48deg at 50% 65%, #b9f3e0, #72b9ad 25%, #e2fff3 49%, #a0dccb 72%, #b9f3e0);
+  --cl-trim-shape: polygon(8% 0, 92% 0, 100% 43%, 86% 100%, 14% 100%, 0 43%);
+  --cl-trim: linear-gradient(170deg, #fff7, transparent 32%, transparent 75%, #164a4844);
+}
+.clab--chamfer .clab-action {
+  --cl-shape: polygon(0 0, 91% 0, 100% 30%, 100% 100%, 9% 100%, 0 70%);
+  --cl-face: linear-gradient(146deg, #a3b6bc 0 9%, #425362 9% 90%, #273640 90%);
+  --cl-face-ink: #fff; --cl-depth: #101a26; --cl-font: 800 17px/1.05 system-ui; --cl-tracking: .08em;
+}
+.clab--keystone .clab-action {
+  --cl-shape: polygon(0 0, 100% 0, 86% 100%, 14% 100%);
+  --cl-face: radial-gradient(circle, #2b1b161c 1px, transparent 1.7px) 0 0 / 7px 6px, linear-gradient(#dfccb0, #ac9678);
+  --cl-depth: #665b4f; --cl-size: 224px; --cl-font: 700 21px/1.05 Georgia, serif;
+}
+.clab--split-flange .clab-action {
+  --cl-shape: polygon(0 0, 15% 0, 20% 13%, 80% 13%, 85% 0, 100% 0, 100% 100%, 85% 100%, 80% 87%, 20% 87%, 15% 100%, 0 100%);
+  --cl-face: linear-gradient(90deg, #adc6cc 15%, #405b63 15% 18%, #8da7ab 18% 82%, #405b63 82% 85%, #adc6cc 85%);
+  --cl-trim: radial-gradient(circle at 5% 50%, #203b43 3px, transparent 4px), radial-gradient(circle at 95% 50%, #203b43 3px, transparent 4px);
+}
+.clab--folded-wing .clab-action {
+  --cl-size: 320px;
+  --cl-shape: polygon(0 0, 50% 18%, 100% 0, 86% 77%, 50% 100%, 14% 77%);
+  --cl-face: conic-gradient(from 180deg at 50% 100%, #9abcf0, #f1f7ff 12%, #729cd4 43%, #c1dafb 53%, #9abcf0);
+  --cl-depth: #354d78;
+}
+.clab--honeycomb .clab-action {
+  --cl-size: 224px; --cl-height: 85px;
+  --cl-shape: polygon(13% 0, 87% 0, 100% 50%, 87% 100%, 13% 100%, 0 50%);
+  --cl-face: linear-gradient(#ffd57f, #cc873a); --cl-depth: #633f23;
+  --cl-trim-shape: var(--cl-shape);
+  --cl-trim: linear-gradient(30deg, #633f233a 18%, transparent 18% 82%, #fff4 82%) 0 0 / 18px 18px;
+}
+.clab--serrated-rail .clab-action {
+  --cl-shape: polygon(0 12%, 7% 12%, 7% 0, 14% 0, 14% 12%, 21% 12%, 21% 0, 28% 0, 28% 12%, 35% 12%, 35% 0, 42% 0, 42% 12%, 49% 12%, 49% 0, 56% 0, 56% 12%, 63% 12%, 63% 0, 70% 0, 70% 12%, 77% 12%, 77% 0, 84% 0, 84% 12%, 91% 12%, 91% 0, 100% 0, 100% 100%, 0 100%);
+  --cl-face: linear-gradient(#a7be81 0 12%, #4e6440 12% 87%, #37482b 87%); --cl-face-ink: #fff;
+  --cl-depth: #26301a; --cl-case: uppercase;
+}
+.clab--switchback .clab-action {
+  --cl-shape: polygon(0 28%, 38% 28%, 57% 0, 100% 0, 100% 72%, 66% 72%, 48% 100%, 0 100%);
+  --cl-face: linear-gradient(152deg, #223b45 20%, #749393 21% 24%, #344f57 25% 73%, #94aaaa 74% 76%, #233a40 77%);
+  --cl-face-ink: #fff; --cl-depth: #18282a;
+}
+.clab--cutout .clab-action {
+  --cl-face: radial-gradient(ellipse 13px 24px at 7% 50%, #131f21 63%, transparent 69%), radial-gradient(ellipse 13px 24px at 93% 50%, #131f21 63%, transparent 69%), linear-gradient(#e8b589, #b77957);
+  --cl-shape: inset(0 round 34px); --cl-size: 285px; --cl-depth: #754a38;
+  --cl-trim-inset: 9px 38px; --cl-trim-radius: 24px; --cl-trim-border: 1px solid #57311f;
+}
+.clab--arch .clab-action {
+  --cl-height: 105px; --cl-size: 218px; --cl-shape: inset(0 round 110px 110px 3px 3px);
+  --cl-face: radial-gradient(ellipse at 50% 90%, #161c30 0 51%, #c0af92 52% 54%, #252e46 55%);
+  --cl-face-ink: #f5e6c7; --cl-depth: #0b1021; --cl-font: 700 17px/1 Georgia, serif;
+}
+.clab--arch .clab-face { padding-block-start: 35px; }
+
+/* Lettering, embossing and printed stock */
+.clab--book-cloth { --cl-halo: #453442; }
+.clab--book-cloth .clab-action {
+  --cl-face: repeating-linear-gradient(0deg, #ffdec71d 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, #21091730 0 1px, transparent 1px 3px), linear-gradient(90deg, #3f1730 11%, #ad7686 12% 12.8%, #672b4a 13% 96%, #3c1730 96%);
+  --cl-face-ink: #ffe2c2; --cl-shape: inset(0 round 2px 8px 8px 2px);
+  --cl-depth: #311926; --cl-font: 700 19px/1 Georgia, serif;
+}
+.clab--broadside .clab-action {
+  --cl-face: #faf0db; --cl-face-ink: #2b1b17; --cl-shape: inset(0);
+  --cl-trim-inset: 7px; --cl-trim-border: 3px double #3b2620; --cl-depth: #927c63;
+  --cl-font: 900 clamp(16px, 5cqw, 25px)/1 Georgia, serif; --cl-case: uppercase; --cl-tracking: -.045em;
+}
+.clab--stencil .clab-action {
+  --cl-face: linear-gradient(120deg, #394d31, #293b21); --cl-face-ink: #fff4ca;
+  --cl-shape: inset(0 round 0); --cl-trim-border: 2px dashed #c6bc8f;
+  --cl-font: 900 18px/1 'Courier New', monospace; --cl-case: uppercase; --cl-tracking: .1em;
+  --cl-depth: #101b0a;
+}
+.clab--text-cartridge .clab-action {
+  --cl-shape: polygon(0 0, 100% 0, 100% 80%, 93% 100%, 0 100%);
+  --cl-face: repeating-linear-gradient(90deg, #111813 0 4px, #374740 4px 7px) bottom / 75% 8px no-repeat, #1c2420;
+  --cl-trim: #381f12; --cl-trim-inset: 8px 14px 15px;
+  --cl-trim-border: 1px solid #c67b48; --cl-depth: #100e0b;
+  --cl-face-ink: #ffd0a1; --cl-font: 700 17px/1 'Courier New', monospace;
+}
+.clab--text-cartridge .clab-face { padding-block-end: 17px; }
+.clab--ribbon-type .clab-action {
+  --cl-shape: polygon(0 7%, 14% 7%, 14% 0, 86% 0, 86% 7%, 100% 7%, 93% 48%, 100% 93%, 86% 93%, 86% 100%, 14% 100%, 14% 93%, 0 93%, 7% 48%);
+  --cl-face: linear-gradient(90deg, #5f2c30 14%, #f6c798 14% 86%, #5f2c30 86%);
+  --cl-font: italic 700 19px/1 Georgia, serif; --cl-depth: #4e262a; --cl-size: 290px;
+}
+.clab--dispatch .clab-action {
+  --cl-shape: inset(0); --cl-face: repeating-linear-gradient(0deg, #384f5c27 0 1px, transparent 1px 12px), linear-gradient(90deg, #7e2735 0 8%, #eacbb5 8% 9%, #f0e4d2 9%);
+  --cl-depth: #746055; --cl-font: 700 18px/1 'Courier New', monospace;
+}
+.clab--debossed-coin .clab-action {
+  --cl-size: 128px; --cl-height: 128px; --cl-shape: circle(50%); --cl-trim-radius: 100%;
+  --cl-face: radial-gradient(circle, #e4b674 0 52%, #937042 53%, #fce0a6 60%, #705132 70%);
+  --cl-trim-border: 2px dotted #593919; --cl-face-ink: #351f10; --cl-depth: #61482b;
+  --cl-font: 800 16px/1 Georgia, serif;
+}
+.clab--debossed-coin .clab-face { grid-auto-flow: row; justify-items: center; align-content: center; gap: 6px; }
+.clab--debossed-coin .clab-label { text-shadow: 0 1px #ffe5a8; }
+.clab--signboard .clab-action {
+  --cl-shape: polygon(0 21%, 35% 21%, 49% 0, 51% 0, 66% 21%, 100% 21%, 100% 100%, 0 100%);
+  --cl-face: repeating-linear-gradient(3deg, #1d080a00 0 6px, #16101032 6px 7px), linear-gradient(#cfa276 0 21%, #563621 21%);
+  --cl-face-ink: #fff0cc; --cl-depth: #2c190f; --cl-font: 700 20px/1 Georgia, serif;
+}
+.clab--signboard .clab-face { padding-block-start: 22px; }
+.clab--index-tab .clab-action {
+  --cl-shape: polygon(0 20%, 52% 20%, 59% 0, 100% 0, 100% 100%, 0 100%);
+  --cl-face: linear-gradient(#e7aa6d 20%, #ffda9c 21% 84%, #d29a57 85%);
+  --cl-depth: #754c36; --cl-font: 800 16px/1 system-ui;
+}
+.clab--carbon-copy .clab-action {
+  --cl-face: linear-gradient(#eee9f7, #d6cae7) 8px 0 / calc(100% - 8px) calc(100% - 15px) no-repeat,
+    linear-gradient(#9da7d9, #7f87bd) 4px 7px / calc(100% - 8px) calc(100% - 14px) no-repeat,
+    linear-gradient(#5a638f, #373d64) 0 14px / calc(100% - 8px) calc(100% - 14px) no-repeat;
+  --cl-shape: inset(0); --cl-depth: #222744; --cl-font: 700 17px/1 'Courier New', monospace;
+}
+.clab--carbon-copy .clab-face { padding-block-end: 22px; }
+
+/* Hardware built around wells, pivots and handles */
+.clab--keycap .clab-action {
+  --cl-shape: inset(0 round 15px); --cl-face: linear-gradient(#d2c9b5, #867e71);
+  --cl-trim: linear-gradient(#f5efe3, #d7c9b7); --cl-trim-radius: 10px; --cl-trim-inset: 4px 9px 13px;
+  --cl-depth: #5f5549; --cl-press: translateY(6px) scale(.985);
+}
+.clab--keycap .clab-face { padding-block-end: 17px; }
+.clab--rocker .clab-action {
+  --cl-face: linear-gradient(165deg, #b0c4bd, #202e2d 7%, #263e39 49%, #101e1a 50% 52%, #5e8881 53%, #263e39 92%);
+  --cl-face-ink: #fff; --cl-shape: inset(0 round 26px); --cl-depth: #0a1614;
+  --cl-press: perspective(250px) rotateX(-17deg); --cl-intent: perspective(250px) rotateX(7deg);
+}
+.clab--pull-handle .clab-action {
+  --cl-face: linear-gradient(#a9c6c8 1%, #3b565a 20%, #14262a 22% 32%, #c6d4d4 33% 39%, #607d81 40% 82%, #273d40 84%);
+  --cl-shape: inset(0 round 36px 36px 8px 8px); --cl-face-ink: #08191c;
+  --cl-depth: #203133; --cl-size: 252px; --cl-height: 86px;
+  --cl-intent: perspective(230px) rotateX(-12deg) translateY(-4px);
+}
+.clab--pull-handle .clab-face { padding-top: 32px; }
+.clab--pull-handle .clab-label, .clab--pull-handle .clab-emblem { color: #fff; }
+.clab--porcelain .clab-action {
+  --cl-shape: inset(0 round 22px 5px 22px 5px); --cl-trim-inset: 3px; --cl-trim-radius: 20px 4px;
+  --cl-face: radial-gradient(ellipse at 36% 9%, #fff 1%, transparent 64%), linear-gradient(133deg, #c5ddc3, #8fb397);
+  --cl-trim-border: 1px solid #effaf0; --cl-depth: #466f59; --cl-font: 700 19px/1 Georgia, serif;
+}
+.clab--porcelain[data-applied] .clab-face::after { box-shadow: inset 0 0 0 3px #d18b3d; }
+.clab--knurled-dial .clab-action {
+  --cl-size: 136px; --cl-height: 136px; --cl-shape: circle(50%); --cl-trim-radius: 50%;
+  --cl-face: repeating-conic-gradient(#7a8188 0 4deg, #454951 4deg 7deg);
+  --cl-trim: radial-gradient(circle at 40% 27%, #526571, #14242d 74%); --cl-trim-inset: 9px;
+  --cl-face-ink: #fff; --cl-depth: #191c24; --cl-font: 750 16px/1 system-ui;
+}
+.clab--knurled-dial .clab-face, .clab--radar-sweep .clab-face, .clab--photocell .clab-face {
+  grid-auto-flow: row; justify-items: center; align-content: center; gap: 7px;
+}
+.clab--knurled-dial[data-applied="1"], .clab--radar-sweep[data-applied="1"] { --cl-icon-transform: rotate(31deg); }
+.clab--knurled-dial[data-applied="2"], .clab--radar-sweep[data-applied="2"] { --cl-icon-transform: rotate(90deg); }
+.clab--knurled-dial[data-applied="3"], .clab--radar-sweep[data-applied="3"] { --cl-icon-transform: rotate(185deg); }
+.clab--toggle-bridge .clab-action {
+  --cl-shape: polygon(0 14%, 22% 14%, 22% 0, 78% 0, 78% 14%, 100% 14%, 100% 100%, 78% 100%, 78% 85%, 22% 85%, 22% 100%, 0 100%);
+  --cl-face: linear-gradient(90deg, #19373a 22%, #6b8583 22% 23%, #bfdbd1 23% 77%, #6b8583 77% 78%, #19373a 78%);
+  --cl-depth: #0f2725; --cl-size: 306px; --cl-font: 800 16px/1 system-ui; --cl-face-gap: 7px;
+}
+.clab--glass-lens .clab-action {
+  --cl-shape: ellipse(50% 50%); --cl-size: 225px; --cl-height: 84px;
+  --cl-face: radial-gradient(ellipse at 47% 10%, #f1fdff 2%, #acc9cd55 36%, transparent 45%), radial-gradient(ellipse, #bfdce3 12%, #689cab 63%, #1e4f60 76%);
+  --cl-trim: radial-gradient(ellipse, transparent 59%, #d7faf9 66%, transparent 72%);
+  --cl-depth: #21495b;
+}
+.clab--piano-stop .clab-action {
+  --cl-shape: polygon(0 8%, 92% 8%, 100% 34%, 100% 86%, 92% 100%, 0 100%);
+  --cl-face: linear-gradient(#eee1b5 8%, #fcf0c9 9% 82%, #baa271 83%);
+  --cl-depth: #796444; --cl-press: translateX(7px); --cl-intent: translateX(-3px); --cl-font: 700 19px/1 Georgia, serif;
+}
+.clab--bakelite .clab-action {
+  --cl-shape: inset(0 round 21px); --cl-face: repeating-linear-gradient(#5c3a2c 0 3px, #331f18 3px 7px);
+  --cl-trim: radial-gradient(ellipse at 50% 12%, #875b48, #482f25 74%);
+  --cl-trim-inset: 8px 25px; --cl-trim-radius: 14px; --cl-trim-border: 1px solid #ae7d62;
+  --cl-face-ink: #fff5e6; --cl-depth: #21120c;
+}
+.clab--padlock .clab-action {
+  --cl-height: 116px; --cl-size: 197px;
+  --cl-face: linear-gradient(#d6ba80, #b48341) bottom / 100% 59% no-repeat;
+  --cl-shape: inset(0 round 10px); --cl-depth: #78592f; --cl-font: 800 17px/1 system-ui;
+}
+.clab--padlock .clab-face { padding-top: 46px; }
+.clab--padlock .clab-face::after {
+  inset: 0 28% auto;
+  height: 57%;
+  border: 10px solid #b8c4c6;
+  border-radius: 45px 45px 0 0;
+  z-index: -2;
+}
+.clab--padlock[data-applied] .clab-face::after { box-shadow: none; border-top-color: #d8eecc; }
+
+/* Cut, folded and hand-worked materials */
+.clab--deckle .clab-action {
+  --cl-shape: polygon(0 5%, 5% 1%, 11% 5%, 18% 0, 29% 4%, 37% 1%, 45% 3%, 57% 0, 68% 4%, 75% 0, 88% 4%, 97% 0, 100% 13%, 97% 33%, 100% 52%, 97% 74%, 100% 94%, 91% 100%, 83% 95%, 76% 100%, 67% 96%, 59% 99%, 47% 95%, 35% 100%, 25% 97%, 14% 100%, 2% 95%, 4% 77%, 0 59%, 3% 41%, 0 25%);
+  --cl-face: radial-gradient(ellipse, #58493230 1px, transparent 1.5px) 0 0 / 5px 7px, #e4d3b5;
+  --cl-depth: #836e55; --cl-font: italic 700 21px/1 Georgia, serif;
+}
+.clab--wax-seal .clab-action {
+  --cl-size: 139px; --cl-height: 139px; --cl-shape: polygon(25% 5%, 42% 2%, 57% 5%, 70% 1%, 82% 9%, 89% 18%, 96% 30%, 94% 42%, 100% 56%, 96% 72%, 85% 82%, 78% 94%, 64% 97%, 50% 93%, 33% 100%, 19% 91%, 13% 78%, 5% 72%, 1% 56%, 7% 43%, 2% 31%, 10% 17%);
+  --cl-face: radial-gradient(circle, #681628 0 55%, #a13648 57%, #c9646b 64%, #700f26 75%);
+  --cl-face-ink: #fff0df; --cl-depth: #48101b; --cl-font: 700 16px/1 Georgia, serif;
+  --cl-trim-radius: 50%; --cl-trim-inset: 12px; --cl-trim-border: 2px solid #e48c875d;
+}
+.clab--wax-seal .clab-face { grid-auto-flow: row; justify-items: center; align-content: center; gap: 6px; }
+.clab--masking-tape .clab-action {
+  --cl-shape: polygon(3% 1%, 99% 7%, 96% 18%, 100% 28%, 97% 40%, 100% 53%, 97% 64%, 100% 76%, 98% 93%, 0 100%, 3% 85%, 0 75%, 4% 57%, 1% 47%, 4% 32%, 1% 18%);
+  --cl-face: repeating-linear-gradient(91deg, #c19957aa 0 1px, #eece91 1px 3px);
+  --cl-depth: #6f5838; --cl-font: italic 800 19px/1 system-ui;
+}
+.clab--masking-tape .clab-face { rotate: -2deg; }
+.clab--ticket-stub .clab-action {
+  --cl-size: 283px;
+  --cl-face: radial-gradient(circle at 77% 0, var(--cl-halo, #30413e) 0 7px, transparent 8px), radial-gradient(circle at 77% 100%, var(--cl-halo, #30413e) 0 7px, transparent 8px), linear-gradient(90deg, #f6e0bd 77%, #e9a898 77%);
+  --cl-shape: inset(0 round 11px); --cl-depth: #82644e;
+  --cl-trim-inset: 9px 23% 9px 8px; --cl-trim-border: 0; --cl-font: 850 17px/1 system-ui;
+}
+.clab--ticket-stub .clab-face { padding-inline-end: 22%; }
+.clab--ticket-stub .clab-face::after { border-right: 2px dashed #694e43; }
+.clab--riso-block .clab-action {
+  --cl-face: radial-gradient(circle, #7523294f 1px, transparent 1.5px) 0 0 / 4px 4px, #f3b18e;
+  --cl-shape: inset(0); --cl-depth: #762f4d; --cl-trim-inset: -4px -3px 5px 5px;
+  --cl-trim-border: 2px solid #df6190; --cl-font: 900 20px/1 system-ui;
+}
+.clab--riso-block .clab-label { text-shadow: 2px 1px #da7796; }
+.clab--torn-foil .clab-action {
+  --cl-shape: polygon(0 0, 97% 4%, 100% 16%, 97% 26%, 100% 38%, 97% 52%, 100% 66%, 97% 79%, 100% 96%, 1% 100%);
+  --cl-face: repeating-linear-gradient(0deg, #9c9fa7 0 2px, #dfe6e9 2px 4px) left / 9% 100% no-repeat, conic-gradient(from 30deg at 72% 40%, #c0c8ca, #eaf2f4, #99a7ae, #d2dce1, #c0c8ca);
+  --cl-depth: #6e7c85; --cl-font: 800 17px/1 system-ui;
+}
+.clab--sewn-patch .clab-action {
+  --cl-shape: inset(0 round 23px 23px 45% 45%); --cl-height: 85px;
+  --cl-face: repeating-linear-gradient(134deg, #ffffff16 0 2px, transparent 2px 4px), #3f4d78;
+  --cl-trim-radius: 20px 20px 45% 45%; --cl-trim-border: 2px dashed #dadab9;
+  --cl-face-ink: #fff6dd; --cl-depth: #272b48;
+}
+.clab--chalk-slate .clab-action {
+  --cl-shape: polygon(1% 3%, 99% 0, 100% 96%, 0 100%);
+  --cl-face: repeating-linear-gradient(0deg, transparent 0 16px, #b7c0ae21 16px 17px), #343936;
+  --cl-trim-border: 1px solid #b5bcae; --cl-face-ink: #fffcec; --cl-depth: #171c1a;
+  --cl-font: italic 700 22px/1 Georgia, serif;
+}
+.clab--folded-note .clab-action {
+  --cl-shape: polygon(0 0, 85% 0, 100% 41%, 100% 100%, 0 100%);
+  --cl-face: linear-gradient(45deg, #c3a87d 50%, transparent 51%) right top / 15% 41% no-repeat, linear-gradient(155deg, #f4ead3, #d8c6a2);
+  --cl-depth: #73624b; --cl-font: italic 700 19px/1 Georgia, serif;
+}
+.clab--linocut .clab-action {
+  --cl-shape: polygon(2% 0, 98% 4%, 100% 95%, 1% 100%);
+  --cl-face: repeating-linear-gradient(137deg, #f6d7a535 0 1px, transparent 1px 9px, #f6d7a535 9px 11px), #3e2a23;
+  --cl-face-ink: #fff0cf; --cl-depth: #201715; --cl-font: 900 20px/1 Georgia, serif;
+}
+
+/* Light, optics and instruments */
+.clab--neon-tube { --cl-halo: #352545; --cl-accent: #ffabe7; }
+.clab--neon-tube .clab-action {
+  --cl-shape: inset(0 round 37px); --cl-face: #271d32; --cl-face-ink: #ffe5f8; --cl-depth: #170f20;
+  --cl-trim-inset: 4px; --cl-trim-radius: 35px; --cl-trim-border: 3px solid #ffade8;
+  --cl-selected: #ffa7df;
+}
+.clab--neon-tube .clab-face::after { box-shadow: 0 0 9px #f27cdd, inset 0 0 9px #f27cdd; }
+.clab--neon-tube .clab-label { text-shadow: 0 0 9px #f27cdd; }
+.clab--prism-edge .clab-action {
+  --cl-shape: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+  --cl-face: linear-gradient(90deg, #7697fb, #af8dff, #ff9bd0, #ffe2b5) bottom / 100% 8px no-repeat, #293045;
+  --cl-face-ink: #fff; --cl-depth: #15162b;
+}
+.clab--prism-edge .clab-emblem { color: #f4c9ff; }
+.clab--photocell .clab-action {
+  --cl-size: 132px; --cl-height: 120px;
+  --cl-shape: polygon(26% 0, 74% 0, 100% 26%, 100% 74%, 74% 100%, 26% 100%, 0 74%, 0 26%);
+  --cl-face: conic-gradient(from 40deg, #293a3a, #171d22, #4d6865, #171d22, #293a3a);
+  --cl-trim: radial-gradient(circle, #1c2d2e 64%, #89b1a7 66%, transparent 68%);
+  --cl-face-ink: #ecfff4; --cl-depth: #131818; --cl-font: 700 15px/1 system-ui;
+}
+.clab--fiber-port .clab-action {
+  --cl-face: radial-gradient(circle, #93ffe1 1px, transparent 2px) left / 18% 9px repeat-y, radial-gradient(circle, #91ceff 1px, transparent 2px) right / 18% 9px repeat-y, #1f303d;
+  --cl-shape: inset(0 round 10px 28px 10px 28px);
+  --cl-face-ink: #ecfbff; --cl-depth: #10232f; --cl-trim-inset: 9px 18%; --cl-trim-border: 1px solid #9ed9ed70;
+}
+.clab--signal-flag .clab-action {
+  --cl-shape: polygon(0 0, 100% 0, 85% 50%, 100% 100%, 0 100%);
+  --cl-face: linear-gradient(90deg, #d8e3d9 5%, #17292d 5% 7%, transparent 7%), linear-gradient(145deg, #f8bc69 0 62%, #ad5535 63%);
+  --cl-depth: #634435; --cl-press: skewY(2deg);
+}
+.clab--signal-flag .clab-face { padding-inline-end: 15%; }
+.clab--radar-sweep { --cl-halo: #21463b; }
+.clab--radar-sweep .clab-action {
+  --cl-size: 140px; --cl-height: 140px; --cl-shape: circle(50%);
+  --cl-face: conic-gradient(from 45deg, transparent 0 220deg, #2fb27853 357deg, transparent 360deg), repeating-radial-gradient(circle, #12241c 0 12px, #54816a 13px 14px);
+  --cl-face-ink: #e2ffd9; --cl-icon-size: 40px; --cl-depth: #0e1a15;
+  --cl-font: 750 16px/1 system-ui;
+}
+.clab--e-ink .clab-action {
+  --cl-shape: polygon(0 7%, 3% 7%, 3% 0, 97% 0, 97% 7%, 100% 7%, 100% 93%, 97% 93%, 97% 100%, 3% 100%, 3% 93%, 0 93%);
+  --cl-face: repeating-linear-gradient(90deg, #0c1a0f14 0 1px, transparent 1px 3px), #c7cfaf;
+  --cl-trim-inset: 7px; --cl-trim-border: 2px solid #4c5c44; --cl-depth: #494c37;
+  --cl-font: 750 16px/1 'Courier New', monospace;
+}
+.clab--e-ink[data-applied="2"] .clab-action { --cl-face: #27372c; --cl-face-ink: #f0f6de; --cl-trim-border: 2px solid #a1ae88; }
+.clab--arc-furnace .clab-action {
+  --cl-shape: polygon(15% 0, 85% 0, 100% 25%, 100% 75%, 85% 100%, 15% 100%, 0 75%, 0 25%);
+  --cl-face: radial-gradient(ellipse, #76351b, #2d1c18 58%, #ac795d 61%, #302522 63%);
+  --cl-face-ink: #fff1d5; --cl-depth: #121717; --cl-selected: #ffc476;
+}
+.clab--arc-furnace .clab-emblem { color: #ffdd8b; filter: drop-shadow(0 0 5px #ff8a3c); }
+.clab--phosphor .clab-action {
+  --cl-shape: inset(0 round 32px / 16px);
+  --cl-face: repeating-linear-gradient(0deg, #001d11 0 2px, transparent 2px 4px), radial-gradient(ellipse at 50% 46%, #2f7b45, #102f25 73%);
+  --cl-depth: #0a2017; --cl-face-ink: #dbffb9; --cl-font: 700 18px/1 'Courier New', monospace;
+}
+.clab--phosphor .clab-emblem { filter: drop-shadow(0 0 5px #bdfa8c); }
+.clab--backlit-shutter .clab-action {
+  --cl-size: 300px; --cl-shape: inset(0 round 3px);
+  --cl-face: linear-gradient(90deg, #202c40 12%, #5696ad 13%, #26384f 15% 85%, #5696ad 87%, #202c40 88%);
+  --cl-trim-inset: 6px 15%; --cl-trim: repeating-linear-gradient(90deg, #b1fbf538 0 1px, transparent 1px 5px);
+  --cl-face-ink: #edffff; --cl-depth: #0e212c; --cl-font: 750 16px/1 system-ui;
+}
+.clab--backlit-shutter[data-applied] .clab-action { --cl-trim: linear-gradient(90deg, #80edff00, #80edff79, #80edff00); }
+
+/* Measured docking points for the moving overlays */
+.clab .clab-docks {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 2cqw, 16px);
+  width: min(620px, 86cqw);
+  margin-block: 14px;
+}
+.clab .clab-dock {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: clamp(70px, 22cqh, 115px);
+  padding: 6px 3px;
+  border: 1px solid #77938c;
+  border-radius: 6px;
+  color: #edf1e8;
+  background: #152024;
+  font-size: clamp(12px, 3.6cqw, 15px);
+  text-align: center;
+}
+.clab .clab-dock-icon { width: 29px; height: 29px; }
+.clab .clab-dock[aria-pressed="true"] { background: #284039; border-color: var(--cl-accent); }
+.clab .clab-dock:enabled:is(:hover, :focus-visible) { background: #334a43; }
+.clab .clab-dock:enabled:active { background: #101a18; }
+.clab .clab-marker {
+  position: absolute;
+  z-index: 2;
+  left: var(--cl-x);
+  top: var(--cl-y);
+  width: calc(var(--cl-w) + 12px);
+  height: calc(var(--cl-h) + 12px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  color: var(--cl-accent);
+  filter: drop-shadow(0 0 calc(4px * var(--cl-intensity)) #000a);
+}
+.clab .clab-marker-ready { transition: left var(--cl-travel) cubic-bezier(.23,.8,.26,1), top var(--cl-travel) cubic-bezier(.23,.8,.26,1); }
+.clab .clab-mark { display: block; width: 100%; height: 100%; }
+.clab .clab-marker[data-anchor="top"], .clab .clab-marker[data-anchor="bottom"] {
+  width: min(var(--cl-w), 109px);
+  height: 48px;
+}
+.clab .clab-marker[data-anchor="top"] { transform: translate(-50%, calc(-100% - var(--cl-h) / 2 + 12px)); }
+.clab .clab-marker[data-anchor="bottom"] { transform: translate(-50%, calc(var(--cl-h) / 2 - 5px)); }
+.clab .clab-marker[data-anchor="left"], .clab .clab-marker[data-anchor="right"] { width: 37px; height: 60px; }
+.clab .clab-marker[data-anchor="left"] { transform: translate(calc(-50% - var(--cl-w) / 2 + 5px), -50%); }
+.clab .clab-marker[data-anchor="right"] { transform: translate(calc(-50% + var(--cl-w) / 2 - 5px), -50%); }
+.clab--ink-swipe, .clab--wax-notary, .clab--perforation, .clab--registration-cross, .clab--suture { --cl-accent: #ffd4a4; --cl-halo: #51433d; }
+.clab--bearing-pin, .clab--signal-flag, .clab--forked-beam, .clab--track-skid, .clab--anchor-weight, .clab--ballast { --cl-accent: #ffe687; }
+.clab--orbit, .clab--radio-waves, .clab--iris, .clab--helix, .clab--tide-line, .clab--capsule-beacon { --cl-accent: #a8e3ff; --cl-halo: #263c52; }
+.clab--ticket-punch, .clab--woven-tie, .clab--priority-bars { --cl-accent: #ffd3e7; --cl-halo: #4b344f; }
+.clab--sliding-plate .clab-marker { z-index: 0; width: calc(var(--cl-w) + 20px); }
+.clab--sliding-plate .clab-dock[aria-pressed="true"] { background: #28403988; }
+
+.clab[data-motion="off"] .clab-face,
+.clab[data-motion="off"] .clab-emblem,
+.clab[data-motion="off"] .clab-marker { transition: none; }
+.clab[data-motion="off"] .clab-action:is(:active,:hover,:focus-visible) .clab-face { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .clab .clab-face, .clab .clab-emblem, .clab .clab-marker { transition: none; }
+  .clab .clab-action:is(:active,:hover,:focus-visible) .clab-face { transform: none; }
+}
+@container (max-height: 240px) {
+  .clab .clab-docks { margin-block: 3px; }
+  .clab .clab-dock-icon { width: 20px; height: 20px; }
+}

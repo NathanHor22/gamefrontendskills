@@ -1,0 +1,45 @@
+.motion-lab {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: hidden;
+  background: var(--motion-ground);
+  color: #fff8e9;
+  font: 15px/1.25 system-ui, sans-serif;
+}
+.motion-lab canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  pointer-events: none;
+}
+.motion-lab .motion-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 10px clamp(12px, 4%, 28px);
+  background: #161718;
+  border-top: 1px solid #ffffff30;
+}
+.motion-lab .motion-state {
+  margin: 0;
+  color: #f2e8d8;
+}
+.motion-lab button {
+  min-height: 44px;
+  padding: 7px 13px;
+  border: 1px solid #cab993;
+  border-radius: 3px;
+  background: #242321;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.motion-lab button:is(:hover, :focus-visible) { background: #463c2c; }
+.motion-lab button:active, .motion-lab button[aria-pressed="true"] { background: #514530; }
+.motion-lab button:focus-visible { outline: 2px solid #ffd88e; outline-offset: 2px; }

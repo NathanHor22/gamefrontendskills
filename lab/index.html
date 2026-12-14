@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playroom — Interaction studies</title>
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="controls.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="surfaces.css">
+  <link rel="stylesheet" href="worlds.css">
+  <link rel="stylesheet" href="type.css">
+</head>
+<body>
+  <div class="playroom">
+    <header class="pr-header">
+      <a class="pr-brand" href="#alpine-line" aria-label="Playroom home">
+        <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+          <rect width="42" height="42" rx="8" fill="currentColor"/>
+          <path d="M7 15 35 7M21 11v8" stroke="#fff8e9" stroke-width="2" stroke-linecap="round"/>
+          <path d="M14 19h14l3 5v7l-3 3H14l-3-3v-7z" fill="#fff8e9"/>
+          <path d="M15 23h12v5H15z" fill="#152949"/><path d="M21 22v7" stroke="#fff8e9"/>
+        </svg>
+        <span>Playroom</span>
+      </a>
+      <span class="pr-header-label">Interaction studies</span>
+    </header>
+    <div class="pr-layout">
+      <aside class="pr-library" aria-label="Study library">
+        <label for="pr-search">Find a study</label>
+        <input id="pr-search" type="search" placeholder="Search by game or study" autocomplete="off" aria-controls="pr-nav pr-picker">
+        <select id="pr-picker" aria-label="Choose a study"></select>
+        <nav id="pr-nav" aria-label="Studies"></nav>
+      </aside>
+      <main class="pr-main">
+        <div class="pr-heading">
+          <div><p id="pr-group"></p><h1 id="pr-title">Interaction studies</h1></div>
+          <button id="pr-inspect" type="button" aria-expanded="false" aria-controls="pr-details" disabled>Inspect study</button>
+        </div>
+        <div class="pr-scene"><div id="stage" aria-labelledby="pr-title"></div></div>
+        <div class="pr-console" aria-label="Study controls">
+          <button id="pr-replay" type="button" disabled>Replay</button>
+          <label class="pr-range"><span>Speed <output for="pr-speed" id="pr-speed-value">1.0×</output></span><input id="pr-speed" type="range" min="0.5" max="2" step="0.1" value="1"></label>
+          <label class="pr-range"><span>Intensity <output for="pr-intensity" id="pr-intensity-value">1.0</output></span><input id="pr-intensity" type="range" min="0.3" max="1.5" step="0.1" value="1"></label>
+          <label class="pr-check"><input id="pr-reduce" type="checkbox"> Reduced motion</label>
+          <label class="pr-check"><input id="pr-timing" type="checkbox"> Frame timing</label>
+          <output id="pr-frame" hidden aria-label="Average frame interval"></output>
+        </div>
+        <p id="pr-report" role="status" hidden></p>
+        <section class="pr-details" id="pr-details" aria-labelledby="pr-details-heading" hidden>
+          <h2 id="pr-details-heading" tabindex="-1">Study construction</h2>
+          <dl>
+            <div><dt>Game study</dt><dd><a id="pr-game" target="_blank" rel="noopener noreferrer"></a> <span id="pr-observation"></span></dd></div>
+            <div><dt>Principle</dt><dd id="pr-principle"></dd></div>
+            <div><dt>Use</dt><dd id="pr-use"></dd></div>
+            <div><dt>Evidence</dt><dd><code id="pr-evidence"></code> <button id="pr-copy" type="button">Copy ID</button> <a href="https://github.com/NathanHor22/gamefrontendskills/blob/main/skills/game-ui-frontend/references/research/catalog.md">Research catalog</a></dd></div>
+            <div><dt>Source</dt><dd id="pr-source"></dd></div>
+          </dl>
+          <p id="pr-copy-status" role="status" hidden></p>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="sources.js"></script>
+  <script src="studio.js"></script>
+  <script src="controls.js"></script>
+  <script src="motion.js"></script>
+  <script src="surfaces.js"></script>
+  <script src="worlds.js"></script>
+  <script src="type.js"></script>
+</body>
+</html>

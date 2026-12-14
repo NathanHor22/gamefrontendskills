@@ -51,6 +51,46 @@ Motion claims need several frames at recorded playheads (`media_positions`) from
 One frame is a still image. A frame from the user's own recording is the best motion evidence: ask for one
 when motion matters.
 
+### Video study
+
+Use the [video analyst brief](../../agents/video-analyst.md) for a full evidence ledger across
+picture, sound and words. Use sparse samples to map the video and dense samples to test claims
+about movement, pivots and occlusion. Connect the evidence to a build or reject decision with
+[Immersion and context](../research/immersion-and-context.md) and the
+[Level design experiment](../research/level-design-experiment.md).
+
+Run the Node 20+ helper from the repository root, or use the absolute script path from another project.
+
+```sh
+node skills/game-ui-frontend/scripts/video-study.mjs --captions talk.json3 --chapters chapters.json --frames frames.json --duration 120
+node skills/game-ui-frontend/scripts/video-study.mjs --captions talk.vtt --duration 120
+node skills/game-ui-frontend/scripts/video-study.mjs --captions whisper.json
+node --test tests/video-study.test.mjs
+```
+
+- Supply at least one input. Captions accept WebVTT (`.vtt`), YouTube JSON3 (`.json3` or a JSON
+  object with `events`), or a segment array such as `[{"start":0,"end":2.4,"text":"Hello"}]`.
+  Whisper JSON with a `segments` array uses the same segment fields.
+- Chapters accept an array or a `chapters` array in an object. A chapter needs `start` and can
+  include `end`. Local chapter exports may use `start_time` and `end_time` instead.
+  Frames accept an array or a `frames` array in an object, with entries like `0.5` or
+  `{"time":4.25}`. Use numeric seconds for chapters, frames and segments.
+- Supply the video duration in seconds to detect trailing gaps. Otherwise the timeline ends at
+  the latest input timestamp. The report uses millisecond timestamps and half-open intervals.
+  Caption coverage is the union of cues, overlap is time covered by at least two cues, and gaps
+  are times with zero cues. With no caption track, caption coverage is unknown.
+- The helper prints timings, coverage totals, candidate playheads and SHA-256 hashes of the
+  input files. A frame manifest hash identifies the list. Hash actual images separately after
+  inspecting them. The helper reads local files, writes only to stdout or stderr, and emits
+  no cue text. Read the original track separately to complete the full reading.
+
+If captions are unavailable, the [Common Pile YouTube dataset card](https://huggingface.co/datasets/common-pile/youtube)
+is an optional narration fallback. Use an individual transcript only if its source matches the
+exact YouTube video ID and the source policy permits access. Skip the fallback if an individual
+match is unavailable without bulk download or corpus scanning. Record the row provenance,
+paraphrase the narration, and verify playheads against the recording. Use the recording for
+claims about sound cues, edits, visuals and game behavior.
+
 ## 4. Write the observation (one per screen)
 
 Describe in this order: **zones** (where things sit), **selection** (how the chosen item differs, inside and

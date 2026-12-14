@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import path from "node:path";
+import { realpathSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { loadRecords, normalize, paths } from "./library.mjs";
 
@@ -278,7 +279,7 @@ function main(args) {
   return json ? JSON.stringify(result, null, 2) : formatResult(result);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   try {
     console.log(main(process.argv.slice(2)));
   } catch (error) {

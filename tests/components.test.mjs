@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { copyFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
+import { copyFileSync, mkdirSync, mkdtempSync, rmSync, symlinkSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
@@ -8,6 +8,19 @@ import { paths } from "../skills/game-ui-frontend/scripts/library.mjs";
 import { indexCatalog, loadCatalog, searchCatalog } from "../skills/game-ui-frontend/scripts/components.mjs";
 
 const catalog = loadCatalog();
+
+test("CLI entry points run through a shared skill directory link", t => {
+  const temp = mkdtempSync(path.join(os.tmpdir(), "guf-linked-"));
+  t.after(() => rmSync(temp, { recursive: true, force: true }));
+  const linked = path.join(temp, "skill");
+  symlinkSync(path.resolve("skills/game-ui-frontend"), linked, "junction");
+  const run = (script, ...args) => spawnSync(process.execPath,
+    [path.join(linked, "scripts", script), ...args], { cwd: temp, encoding: "utf8" });
+  const result = run("components.mjs", "validate");
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(JSON.parse(result.stdout).components, catalog.components.length);
+  assert.match(run("audition.mjs").stderr, /Usage: audition/);
+});
 
 test("the catalogue covers distinct constructions and resolves inspected evidence", () => {
   assert.ok(catalog.components.length >= 24);

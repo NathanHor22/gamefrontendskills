@@ -76,20 +76,24 @@ test("previous setup commands point to skills.sh without writing to the website"
   assert.equal(fs.readFileSync(path.join(project, "index.html"), "utf8"), "<title>Studio</title>");
 });
 
-test("one portable skill provides the research and six roles outside the website", () => {
+test("one portable skill provides the research and nine roles outside the website", () => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), "guf-session-"));
   const project = path.join(temp, "website");
   const bundle = path.join(temp, "bundle");
   fs.mkdirSync(project);
   fs.cpSync(SKILL, bundle, { recursive: true, filter: (file) => path.basename(file) !== "node_modules" });
   const entry = fs.readFileSync(path.join(bundle, "SKILL.md"), "utf8");
-  for (const role of ["video-analyst", "game-design-philosopher", "game-librarian", "gameplay-web-designer", "unslop", "game-design-critic"]) {
+  for (const role of ["video-analyst", "game-design-philosopher", "game-librarian", "gameplay-web-designer", "unslop", "game-design-critic",
+    "originality-director", "level-designer", "typography-director"]) {
     const profile = `agents/${role}.md`;
     assert.ok(entry.includes(profile) && fs.existsSync(path.join(bundle, profile)), role);
   }
   for (const resource of ["references/components.md", "references/workflows/audition.md",
     "references/workflows/studio-benchmark.md", "references/research/immersion-and-context.md",
-    "scripts/components.mjs", "scripts/audition.mjs"]) {
+    "references/motion-engineering.md", "references/material-workshop.md", "references/level-direction.md",
+    "references/type-direction.md", "references/workflows/competition.md", "references/visual-search.md",
+    "references/originality.md", "scripts/visual-search.mjs", "scripts/design-memory.mjs",
+    "scripts/competition.mjs", "scripts/components.mjs", "scripts/audition.mjs"]) {
     assert.ok(fs.existsSync(path.join(bundle, resource)), resource);
   }
   for (const resource of ["signs.md", "rtl.md", "LICENSE"]) {

@@ -5,13 +5,9 @@ description: Build or redesign playable website interfaces in JavaScript, TypeSc
 
 # Game UI for frontend websites
 
-A game gives someone a reason to act and makes the consequence visible. Start with what the visitor
-came to do. Study how a game handles an equivalent decision, then design the website's own space,
-controls and feedback around its subject.
+A game gives someone a reason to act and makes the consequence visible. Start with what the visitor came to do. Study how a game handles an equivalent decision, then design the website's own space, controls and feedback around its subject.
 
-For website direction, builds and redesigns, draw the interaction and art direction exclusively from the game
-research shipped with this skill. The user's project supplies the subject, content, artwork, brand
-and technical constraints. Use the bundled studies and `data/games.json` for game evidence. A
+For website direction, builds and redesigns, draw the interaction and art direction exclusively from the game research shipped with this skill. The user's project supplies the subject, content, artwork, brand and technical constraints. Use the bundled studies and `data/games.json` for game evidence. A
 template or web pattern can help implement a decision once you have its source. Use `--bundled`
 for library lookups. Leave website galleries, component showcases, personal reference
 sites and new game searches out of this process. A request to research new material has its own workflow.
@@ -118,10 +114,13 @@ just to fill space. A press bed can have a working rail. A flat, inked button al
 
 ## Research, design and critique
 
+Before opening examples, have the [originality director](agents/originality-director.md) challenge three paths using the [originality test](references/originality.md). Keep design memory off unless the user explicitly opts in. Never save client material.
+Have the [level designer](agents/level-designer.md) block the [route](references/level-direction.md) through the scene and the [typography director](agents/typography-director.md) fit the [real words](references/type-direction.md) to the controls at phone size. Test the longest label and the return trip.
+For permitted local frames use [visual search](references/visual-search.md). Build the chosen action with [motion engineering](references/motion-engineering.md) and [materials](references/material-workshop.md). Inspect interrupted input, reduced motion and the least capable target. Audition original adaptations using the optional [Playroom](https://github.com/NathanHor22/gamefrontendskills/tree/main/lab) as a construction reference after choosing the interaction.
 Route supplied footage to the [video analyst](agents/video-analyst.md) and game decisions to the [game design philosopher](agents/game-design-philosopher.md). Use [immersion and context](references/research/immersion-and-context.md) to test whether the setting helps the visitor act.
 Route each main component to the [game librarian](agents/game-librarian.md). Give its evidence and the philosopher's findings to the [gameplay web designer](agents/gameplay-web-designer.md).
 Give the [design critic](agents/game-design-critic.md) the first usable journey without the design rationale. Give [Unslop](agents/unslop.md) the observed failures and editable files. Replay after corrections.
-Use the [final-cut gates](references/creative-direction.md#the-orchestrator-owns-the-final-cut) to judge the actual brand outcome. For controlled model comparisons, use the [studio benchmark](references/workflows/studio-benchmark.md). Use the relevant role alone for a research-only, transfer-only or review request.
+Use the [final-cut gates](references/creative-direction.md#the-orchestrator-owns-the-final-cut) to judge the actual brand outcome. For controlled model comparisons use the [studio benchmark](references/workflows/studio-benchmark.md) and [blind competition](references/workflows/competition.md). Use the relevant role alone for a research-only, transfer-only or review request.
 When independent review is available, give the reviewer the role prompt and absolute skill path. Otherwise run the passes inline, disclose self-review and leave independence unverified.
 
 ## Tools

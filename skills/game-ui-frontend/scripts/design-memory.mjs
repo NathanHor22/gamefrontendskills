@@ -191,7 +191,7 @@ function main([action, ...args]) {
   return designMemory({ action, root, owner, profile, tag, decision, consent: tag === "--yes" });
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process.argv[1])).href) {
   try {
     console.log(JSON.stringify(main(process.argv.slice(2)), null, 2));
   } catch (error) {

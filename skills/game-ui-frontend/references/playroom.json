@@ -1,0 +1,261 @@
+{
+  "wf-desdemona-node-brief": [
+    "Buttons#lab-buttons-facet",
+    "Buttons#lab-buttons-cutout",
+    "Buttons#lab-buttons-glass-lens",
+    "Buttons#lab-buttons-padlock",
+    "Buttons#lab-buttons-photocell",
+    "Buttons#lab-buttons-backlit-shutter",
+    "Indicators#lab-indicators-bearing-pin",
+    "Indicators#lab-indicators-anchor-weight",
+    "Indicators#lab-indicators-capsule-beacon",
+    "Worlds#seed-vault",
+    "Transitions#blueprint-unfold",
+    "Transitions#silk-knot-release"
+  ],
+  "wf-navigation-inline-loadout": [
+    "Buttons#lab-buttons-chamfer",
+    "Buttons#lab-buttons-split-flange",
+    "Buttons#lab-buttons-serrated-rail",
+    "Buttons#lab-buttons-text-cartridge",
+    "Buttons#lab-buttons-keycap",
+    "Buttons#lab-buttons-rocker",
+    "Buttons#lab-buttons-knurled-dial",
+    "Buttons#lab-buttons-toggle-bridge",
+    "Buttons#lab-buttons-piano-stop",
+    "Buttons#lab-buttons-bakelite",
+    "Buttons#lab-buttons-torn-foil",
+    "Buttons#lab-buttons-sewn-patch",
+    "Indicators#lab-indicators-check-tab",
+    "Indicators#lab-indicators-priority-bars"
+  ],
+  "persona-5-royal-opening-study": [
+    "Buttons#lab-buttons-keystone",
+    "Buttons#lab-buttons-pull-handle",
+    "Indicators#lab-indicators-double-rule",
+    "Indicators#lab-indicators-sliding-plate",
+    "Cameras#greenhouse-dolly",
+    "Cameras#saltworks-dolly-zoom",
+    "Cameras#reef-multiplane"
+  ],
+  "wf-origin-system-destinations": [
+    "Buttons#lab-buttons-folded-wing",
+    "Buttons#lab-buttons-honeycomb",
+    "Buttons#lab-buttons-switchback",
+    "Buttons#lab-buttons-arch",
+    "Buttons#lab-buttons-signboard",
+    "Buttons#lab-buttons-prism-edge",
+    "Buttons#lab-buttons-fiber-port",
+    "Buttons#lab-buttons-signal-flag",
+    "Buttons#lab-buttons-radar-sweep",
+    "Indicators#lab-indicators-orbit",
+    "Indicators#lab-indicators-signal-flag",
+    "Indicators#lab-indicators-track-skid",
+    "Indicators#lab-indicators-needle",
+    "Indicators#lab-indicators-crescent",
+    "Indicators#lab-indicators-radio-waves",
+    "Indicators#lab-indicators-helix"
+  ],
+  "life-is-strange-before-the-storm-opening-study": [
+    "Buttons#lab-buttons-book-cloth",
+    "Indicators#lab-indicators-corner-jaw",
+    "Indicators#lab-indicators-sighting-ring",
+    "Indicators#lab-indicators-left-caret",
+    "Indicators#lab-indicators-iris",
+    "Indicators#lab-indicators-gripper",
+    "Transitions#swatch-fan",
+    "Transitions#postcard-register"
+  ],
+  "sifu-board-anatomy": [
+    "Buttons#lab-buttons-broadside",
+    "Buttons#lab-buttons-ribbon-type",
+    "Buttons#lab-buttons-dispatch",
+    "Buttons#lab-buttons-index-tab",
+    "Buttons#lab-buttons-carbon-copy",
+    "Buttons#lab-buttons-deckle",
+    "Buttons#lab-buttons-wax-seal",
+    "Buttons#lab-buttons-masking-tape",
+    "Buttons#lab-buttons-ticket-stub",
+    "Buttons#lab-buttons-riso-block",
+    "Buttons#lab-buttons-chalk-slate",
+    "Buttons#lab-buttons-folded-note",
+    "Buttons#lab-buttons-linocut",
+    "Buttons#lab-buttons-e-ink",
+    "Indicators#lab-indicators-ink-swipe",
+    "Indicators#lab-indicators-perforation",
+    "Indicators#lab-indicators-wax-notary",
+    "Indicators#lab-indicators-ticket-punch",
+    "Indicators#lab-indicators-registration-cross",
+    "Indicators#lab-indicators-woven-tie",
+    "Indicators#lab-indicators-suture",
+    "Worlds#folded-archive",
+    "Transitions#letterpress-drop",
+    "Transitions#archive-curl",
+    "Transitions#weavers-zip"
+  ],
+  "gran-turismo-psp-opening-study": [
+    "Buttons#lab-buttons-stencil",
+    "Buttons#lab-buttons-debossed-coin",
+    "Buttons#lab-buttons-porcelain",
+    "Buttons#lab-buttons-neon-tube",
+    "Buttons#lab-buttons-arc-furnace",
+    "Buttons#lab-buttons-phosphor",
+    "Indicators#lab-indicators-shelf-lamp",
+    "Indicators#lab-indicators-forked-beam",
+    "Indicators#lab-indicators-ballast",
+    "Indicators#lab-indicators-tide-line",
+    "Transitions#matchbox-latch",
+    "Transitions#gasket-seat"
+  ],
+  "sf6-stage-route-scene-and-index": [
+    "Worlds#alpine-line"
+  ],
+  "ff16-situation-map-anatomy": [
+    "Worlds#tide-pocket"
+  ],
+  "alien-isolation-map-anatomy": [
+    "Worlds#night-transfer",
+    "Transitions#lantern-iris",
+    "Transitions#ferrofluid-mask",
+    "Transitions#survey-scanline",
+    "Transitions#cyanotype-drain",
+    "Cameras#orchard-plan-view",
+    "Materials#refractive-lens",
+    "Materials#phosphor-raster",
+    "Backgrounds#orographic-atlas",
+    "Backgrounds#pneumatic-score"
+  ],
+  "sh2r-footprints": [
+    "Worlds#reed-watch"
+  ],
+  "p3r-map-select-list": [
+    "Worlds#kiln-yard"
+  ],
+  "dbfz-course-ribbon": [
+    "Worlds#orbital-post"
+  ],
+  "mlbb-old-lobby-island": [
+    "Worlds#lantern-market"
+  ],
+  "msmr-map-legend": [
+    "Worlds#reef-station"
+  ],
+  "sega-rally-revo-psp-gamebox-controls": [
+    "Transitions#buoy-inertia",
+    "Transitions#tram-switchback",
+    "Cameras#glider-bank",
+    "Cameras#courier-look-ahead"
+  ],
+  "tomb-raider-legend-psp-gamebox-controls": [
+    "Transitions#spillway-hinge",
+    "Transitions#potters-wheel",
+    "Cameras#kiln-orbit",
+    "Cameras#viaduct-crane",
+    "Cameras#cave-boom-stop"
+  ],
+  "arkham-origins-ambient-cuts-and-menu-return": [
+    "Transitions#wool-curtain",
+    "Transitions#opera-wings"
+  ],
+  "clair-obscur-expedition-33-skills-anatomy": [
+    "Transitions#pendulum-token",
+    "Transitions#salt-crystallize"
+  ],
+  "cvs2-diamond-roster-team-slots": [
+    "Transitions#enamel-tiles",
+    "Transitions#quilt-interleave"
+  ],
+  "soulcalibur-broken-destiny-psp-gamebox-controls": [
+    "Transitions#reed-shutters",
+    "Transitions#flip-clock-cam"
+  ],
+  "silent-hill-origins-psp-gamebox-controls": [
+    "Cameras#ferry-sidecar",
+    "Cameras#snowcat-dead-zone"
+  ],
+  "batman-arkham-vr-opening-study": [
+    "Cameras#observatory-pan",
+    "Materials#folded-stock",
+    "Backgrounds#paper-canopy",
+    "Backgrounds#silt-dunes",
+    "Typography#type-lockgate"
+  ],
+  "tenchu-shadow-assassins-psp-gamebox-controls": [
+    "Cameras#glasshouse-rack-focus",
+    "Cameras#aqueduct-cut"
+  ],
+  "virtua-tennis-world-tour-psp-gamebox-controls": [
+    "Cameras#foundry-split-view"
+  ],
+  "alien-isolation-opening-study": [
+    "Backgrounds#basalt-eclipse",
+    "Materials#wax-transmission"
+  ],
+  "crash-team-racing-1999-opening-study": [
+    "Materials#ps1-polygon-deck",
+    "Materials#carbon-layup",
+    "Backgrounds#switchback-parallax"
+  ],
+  "crash-purple-riptos-rampage-opening-study": [
+    "Materials#cel-hard-light",
+    "Backgrounds#tidal-ice-plates"
+  ],
+  "colin-mcrae-rally-2-0-opening-study": [
+    "Materials#halftone-proof",
+    "Backgrounds#velodrome-traces"
+  ],
+  "batman-arkham-shadow-opening-study": [
+    "Materials#privacy-glass",
+    "Backgrounds#deep-sonar"
+  ],
+  "crash-of-the-titans-opening-study": [
+    "Materials#tension-weave",
+    "Backgrounds#copper-loom"
+  ],
+  "crash-bandicoot-2-cortex-strikes-back-opening-study": [
+    "Materials#brushed-alloy",
+    "Backgrounds#magnetic-filings"
+  ],
+  "crash-bandicoot-warped-opening-study": [
+    "Materials#holographic-seal",
+    "Backgrounds#orrery-shadow"
+  ],
+  "crash-twinsanity-opening-study": [
+    "Materials#wet-enamel",
+    "Backgrounds#estuary-silver"
+  ],
+  "clair-obscur-expedition-33-opening-study": [
+    "Materials#chalk-rubbing",
+    "Backgrounds#screenprint-bloom",
+    "Backgrounds#lunar-lithography"
+  ],
+  "capcom-vs-snk-2-opening-study": [
+    "Materials#sandcast-relief",
+    "Backgrounds#porcelain-kintsugi",
+    "Backgrounds#ribbon-aurora"
+  ],
+  "crash-bandicoot-n-sane-trilogy-opening-study": [
+    "Backgrounds#ink-weather"
+  ],
+  "final-fantasy-xvi-opening-study": [
+    "Backgrounds#kiln-updraft"
+  ],
+  "forza-horizon-5-opening-study": [
+    "Backgrounds#night-switchyard"
+  ],
+  "hi-fi-rush-opening-study": [
+    "Typography#type-riftmark"
+  ],
+  "sf6-main-mode-three-typographic-worlds": [
+    "Typography#type-counterspace"
+  ],
+  "colin-mcrae-rally-2-0-main-menu-anatomy": [
+    "Typography#type-tidewheel"
+  ],
+  "fc25-career-hub-anatomy": [
+    "Typography#type-axis-press"
+  ],
+  "papers-please-opening-study": [
+    "Typography#type-departure"
+  ]
+}

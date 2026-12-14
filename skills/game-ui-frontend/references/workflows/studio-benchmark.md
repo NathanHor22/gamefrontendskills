@@ -41,6 +41,22 @@ a record of the verb, constraint and three distinct structures before examples
 or ranked hits, then record the independent sources consulted. Review anonymously
 under the same concept criteria and report the transfer outcome separately.
 
+## Night Count pilot
+
+One withheld brief asked for a one-screen annual moth survey with a reversible porch light. The synthetic counts were 5 with the light on and 14 with it off. The comparison permitted no causal claim. Three models received the same brief in fresh sessions with a ten-minute limit per prototype. The baseline was `85d907f`. The candidate was a working snapshot of the nine-role workflow before the final critique changes. The task hash was recorded after baseline authorship started. Treat this as a pilot, with one independent reviewer and no repeats per condition.
+
+| Model | Baseline | Candidate | Change |
+| --- | ---: | ---: | ---: |
+| Opus 5.5 | 52 | 61 | +9 |
+| GPT 6.2 Sol | 74 | 65 | −9 |
+| GPT 6.3 Astra | 92 | 89 | −3 |
+
+The reviewer saw anonymous frames from both sessions at 1440 × 900 and 390 × 844, candidate session first. No prototype cleared every gate. In a separate reduced-motion check, Enter and touch changed the command and restored it on reversal in all six. Two rapid activations restored the original control state. These checks do not establish full accessibility or visual synchronisation.
+
+Use the failures in future reviews. One switch repeated the result in a second caption. A desktop crop hid part of a flock. In another scene the displayed count reached 14 before the light dimmed. On a phone, check the scene, command and explanation together. If both counts must be visible immediately, make the switch reveal a difference the numbers alone cannot express. Use separate snapshots when the data cannot support tracking individual animals between observations.
+
+This brief is now practice material. Test the corrections with an unseen task and reverse session order before drawing conclusions about transfer.
+
 ## Limited trial
 
 Three anonymous runs delivered 18 concepts. The three release-note pilots

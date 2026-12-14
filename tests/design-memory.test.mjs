@@ -26,6 +26,17 @@ test("inspect and rejected writes create nothing before explicit opt-in", t => {
   assert.deepEqual(fs.readdirSync(root), []);
 });
 
+test("linked global installation runs inspect without opting in", t => {
+  const { root } = fixture(t);
+  const linked = path.join(root, "linked scripts");
+  fs.symlinkSync(path.dirname(script), linked, "junction");
+  const result = spawnSync(process.execPath, [path.join(linked, "design-memory.mjs"),
+    "inspect", root, "owner-a", "studio"], { encoding: "utf8" });
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(JSON.parse(result.stdout), null);
+  assert.deepEqual(fs.readdirSync(root), ["linked scripts"]);
+});
+
 test("stores only allowed decision counts, forgets a tag and revokes consent on purge", t => {
   const { root, run } = fixture(t);
   run("opt-in", { consent: true });

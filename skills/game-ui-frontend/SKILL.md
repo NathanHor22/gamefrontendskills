@@ -100,7 +100,7 @@ Keep the hit box still and the keyboard focus outline visible. For a named game,
 or the [close studies](references/research/target-and-menu-controls.md). Rebuild the relationship between
 the command, the selected subject and the next screen with the site's own art and content.
 
-Say each thing once. One readable label can carry a choice or a whole section. Skip the oversized
+Give each button one readable command. Remove any subtitle that repeats the action or spoils its result. Skip the oversized
 background word, tiny eyebrow and fine-print caption that all repeat the same idea. Put essential
 instructions, prices and errors beside the decision in readable body text, including on phones.
 Use the [bundled No AI Slop editor](references/no-ai-slop/editor.md) when writing or revising visitor-facing copy.
@@ -111,6 +111,8 @@ Leave out ornamental slashes and padded numbers such as `/ WORK`, `PROJECT / 02`
 Use an actual name like **Work**, or **Step 2 of 3** when someone is completing a real sequence.
 Keep the surface simple. Omit thick or hairline 3D strokes, stacked bevels and wireframe grids added
 just to fill space. A press bed can have a working rail. A flat, inked button already has a shape.
+
+Before accepting the scene, compare the press, midpoint, settled result and immediate reversal on phone and desktop. Check every item needed to verify the result for cropping or occlusion. Acknowledge input immediately, then make the displayed outcome agree with the scene. Test the same information with motion off.
 
 ## Research, design and critique
 

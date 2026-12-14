@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 import path from "node:path";
-import { realpathSync } from "node:fs";
+import { realpathSync, existsSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { loadRecords, normalize, paths } from "./library.mjs";
+
+const indexUrl = new URL("../references/playroom.json", import.meta.url);
+const playroom = existsSync(indexUrl) ? JSON.parse(readFileSync(indexUrl, "utf8")) : {};
 
 const DIRECTIONS = ["technical", "ceremonial", "kinetic", "intimate", "print", "archival"];
 const SPACES = ["rail", "wide", "overlay", "spatial", "column", "compact", "grid", "corner", "split"];
@@ -70,7 +73,8 @@ function observationResult(entry) {
   const { id, game, gameId, observed, inferred, evidence_level, confidence, confidence_note, source,
     website_translation, screen, screen_label } = entry;
   return {
-    id, game, gameId, screen: screen_label ?? screen, observed, inferred, website_translation,
+      id, game, gameId, screen: screen_label ?? screen, observed, inferred, website_translation,
+      studies: playroom[id] ?? [],
     evidence_level, confidence, confidence_note, source,
   };
 }
@@ -243,6 +247,7 @@ function formatResult(result) {
         `Evidence · ${entry.game}, ${entry.id}, ${entry.evidence_level} (${entry.source.url})`,
         ...[entry.observed].flat().filter(Boolean),
         ...[entry.confidence_note, entry.inferred].flat().filter(Boolean),
+        ...(entry.studies?.length ? ["Playroom examples (original) · " + entry.studies.join(", ")] : []),
       ]));
   }
   if (excluded.length) lines.push("", "## Incompatible constructions", ...excluded.map((entry) => `- ${entry.title} · ${entry.reason}`));

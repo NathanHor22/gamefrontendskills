@@ -11,6 +11,8 @@ binding constraint from the owner's work. Record three structures with different
 causes, feedback and paths through states. Query independent bundled game studies
 for the distinct decisions in those structures.
 
+After selecting an observation, consult its optional [Playroom addresses](../references/playroom.json). Each address gives a group and fragment for a local copy of [the lab](https://github.com/NathanHor22/gamefrontendskills/tree/main/lab). For example, open `lab/index.html#alpine-line`. Inspect one applicable construction, explain its limits and adapt it to the current material. The examples are original interpretations. Never install the lab in a site or claim a study was played if only its ID was available.
+
 1. Search with a short task, the brief, and the relevant mood. Pass known
    placement, device and direction constraints explicitly. Use separate searches
    for separate decisions such as inspecting a destination and confirming it.

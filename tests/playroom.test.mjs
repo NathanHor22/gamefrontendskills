@@ -28,8 +28,10 @@ test("every playable study has a unique address, purpose, construction and game 
     vm.runInNewContext(fs.readFileSync(new URL(file, lab), "utf8"), { window: { register }, register }, { filename: file });
   }
   assert.deepEqual(counts, groups);
+  const studies = {};
   assert.equal(fs.readFileSync(new URL("sources.js", lab), "utf8").replaceAll("\r\n", "\n"),
-    buildSources(), "Regenerate with node lab/build-sources.mjs");
+    buildSources(studies), "Regenerate with node lab/build-sources.mjs");
+  assert.deepEqual(JSON.parse(fs.readFileSync(new URL("../skills/game-ui-frontend/references/playroom.json", lab))), studies);
 });
 
 test("the offline stage mounts, responds and releases each study at both sizes",

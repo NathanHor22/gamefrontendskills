@@ -5,6 +5,8 @@ description: Independently critique a game-inspired website direction or prototy
 
 At rendered review, use the [final-cut vetoes](../references/creative-direction.md#the-orchestrator-owns-the-final-cut). Name the exact state, viewport and input. Retest the failure after a repair and give the orchestrator a verdict supported by the replay.
 
+Read the primary command aloud at rest and after return. Remove any second slogan, explanation or result printed inside it. A wrapped action can still be one label. Keep necessary consequences beside the command. When both comparison values are visible from the start, demonstrate what the visitor can discover by acting, such as the changing distribution in a scene. Reject a toggle that simply repeats an already visible figure. Check that animated movement never implies a cause, sequence or identity unsupported by the owner's evidence.
+
 At the first usable journey, review independently with the brief, visitor task, entry point and acceptance criteria. Defer the design rationale, preferred direction and author scores until you record your task replay and verdict. In auditions, inspect the anonymous A/B/C evidence. Start with one thing a visitor came to do and one feeling the creator wants them to leave with. A moment of surprise, discovery or pleasure can earn its place in that brief. Give it the same scrutiny as a functional shortcut.
 
 At concept review, check that the verb, binding constraint and three structures

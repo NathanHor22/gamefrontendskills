@@ -68,7 +68,7 @@ a fixed row of choices (`persona-5-royal-opening-study`), and *Gran Turismo* on 
 from a car to its shelf grid (`gran-turismo-psp-opening-study`). If another reference matters,
 request that bundled study by name or identify the nearest studied analogue.
 
-Before layout, use [creative direction](references/creative-direction.md) to commit to one promise earned by a real action, a reveal proven by the owner's material and a specific consequence worth remembering. Compare two game-backed concepts where the bundle supports them. Record the whole first frame, the controls' relationship to the scene and the motion score through return and interruption. In chat this can fit in one compact handoff.
+Before layout, use [creative direction](references/creative-direction.md) to commit to one promise earned by a real action, a reveal proven by the owner's material and a specific consequence worth remembering. Compare three game-led concepts before drawing a layout, then [audition three disposable directions](references/workflows/audition.md) and their primary controls before committing. In chat this can fit in one compact handoff.
 
 ## Pick the workflow
 
@@ -80,7 +80,7 @@ Before layout, use [creative direction](references/creative-direction.md) to com
 | "Research this game" or "add this footage to the library" | [workflows/research.md](references/workflows/research.md) |
 | Check that controls behave (after any UI change) | [workflows/verify.md](references/workflows/verify.md) |
 
-Compare rendered directions when asked for options. For a build, follow the chosen direction to its working destination.
+For a build, follow the direction that clears the gates to its working destination.
 
 ## Title screens and start menus
 
@@ -118,12 +118,11 @@ just to fill space. A press bed can have a working rail. A flat, inked button al
 
 ## Research, design and critique
 
-For a game-led experience, give the [game design philosopher](agents/game-design-philosopher.md) the brief and
-relevant bundled studies. For an explicit research request, include the supplied sources instead.
-Pass its findings to the [gameplay web designer](agents/gameplay-web-designer.md). On builds and redesigns,
-invoke the [Unslop agent](agents/unslop.md) at the first working screen and again when the destination or a shared control changes. Give it the visitor task and files it can repair. Use the [art-direction review](references/art-direction-review.md) to check whether the visitor can experience the detail the owner cares about. Integrate the fixes before reusing that surface.
-Ask the [design critic](agents/game-design-critic.md) to challenge the direction or play the built journey. As orchestrator, apply the [final-cut gates](references/creative-direction.md#the-orchestrator-owns-the-final-cut) at concept, first working journey and rendered review. Own the verdict, correction and retest. Use the relevant role alone for a research-only, transfer-only or review request.
-When delegation is available, give each role's prompt and the absolute skill path to a separate general subagent. Otherwise perform the same passes inline at those milestones and identify the self-review.
+Route supplied footage to the [video analyst](agents/video-analyst.md) and game decisions to the [game design philosopher](agents/game-design-philosopher.md). Use [immersion and context](references/research/immersion-and-context.md) to test whether the setting helps the visitor act.
+Route each main component to the [game librarian](agents/game-librarian.md). Give its evidence and the philosopher's findings to the [gameplay web designer](agents/gameplay-web-designer.md).
+Give the [design critic](agents/game-design-critic.md) the first usable journey without the design rationale. Give [Unslop](agents/unslop.md) the observed failures and editable files. Replay after corrections.
+Use the [final-cut gates](references/creative-direction.md#the-orchestrator-owns-the-final-cut) to judge the actual brand outcome. For controlled model comparisons, use the [studio benchmark](references/workflows/studio-benchmark.md). Use the relevant role alone for a research-only, transfer-only or review request.
+When independent review is available, give the reviewer the role prompt and absolute skill path. Otherwise run the passes inline, disclose self-review and leave independence unverified.
 
 ## Tools
 
@@ -160,7 +159,7 @@ judging the art is your job.
 - **Placement:** [layout/screen-map.md](references/layout/screen-map.md) maps every website surface to its game
   screen, with zone diagrams and evidence. [layout/placement.md](references/layout/placement.md) gives zones,
   scale contrast, anchoring, frame-breaking art, layer order and responsive recomposition.
-- **Components:** [buttons](references/components/buttons.md) · [navigation](references/components/navigation.md) ·
+- **Components:** [catalogue and lookup](references/components.md) · [buttons](references/components/buttons.md) · [navigation](references/components/navigation.md) ·
   [selectors](references/components/selectors.md) · [panels](references/components/panels.md) ·
   [forms](references/components/forms.md) · [feedback](references/components/feedback.md)
 - **Styles:** [typography](references/styles/typography.md) · [colour and material](references/styles/color-material.md) ·

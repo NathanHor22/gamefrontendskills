@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: npm ci --ignore-scripts
-      - run: node --test tests/library.test.mjs tests/package.test.mjs
+      - run: node --test tests/library.test.mjs tests/package.test.mjs tests/components.test.mjs tests/video-study.test.mjs
       - run: node skills/game-ui-frontend/scripts/library.mjs check
   browser:
     if: github.event_name == 'workflow_dispatch'
@@ -27,4 +27,4 @@ jobs:
           node-version: "22"
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: node --test --test-concurrency=1 tests/browser.test.mjs
+      - run: node --test --test-concurrency=1 tests/browser.test.mjs tests/audition.test.mjs

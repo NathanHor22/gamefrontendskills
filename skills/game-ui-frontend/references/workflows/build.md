@@ -17,6 +17,10 @@ These are examples of reasoning from a source. Find another bundled moment when 
 
 Use the [controls by edition](../research/catalog.md#by-game) or [handheld footage](../research/handheld-control-footage.md) for the decision and the [control study](../research/target-and-menu-controls.md) for construction.
 
+## Develop and audition the direction
+
+Follow [creative direction](../creative-direction.md#compare-concepts-with-game-evidence) before drawing sections. Compare three visitor mechanics, search each main component individually and check its alternatives against the governing art bible. After concept review, render and audition three disposable directions and their main controls with the [audition workflow](audition.md). Keep the drafts outside the user's project. For a component-only brief, work within that control's actual placement and states. Use the inline fallback when rendering is unavailable. If the user asks for a plan first, present it before editing the project.
+
 ## Specify the visitor journey
 
 Before settling the layout of a game-led opening or page, use one named item from the brief to describe the whole journey. Record the edition and observation ID or documented playhead. Name the choice the game made and the behaviour you’ll adapt. Keep the owner’s requirements, the observed source and the original design decisions clear.
@@ -33,7 +37,7 @@ Check both composition and action. If the first frame is a standard headline and
 
 ## Let the start screen do useful work
 
-Build one named item through to its working result and return before extending the layout. Give it a recognisable action on a visibly shaped button or link. Hand the first usable scene to the [Unslop agent](../../agents/unslop.md) with the acceptance criteria, route or local file and editable files. Once the full journey works, have Unslop replay it and give the same criteria to the [design critic](../../agents/game-design-critic.md).
+Build one named item through to its working result and return before extending the layout. Give it a recognisable action on a visibly shaped button or link. At the first complete usable journey, give an independent [design critic](../../agents/game-design-critic.md) the brief, task, acceptance criteria and route before sharing the rationale. Send its recorded failures and the editable files to [Unslop](../../agents/unslop.md). Correct or remove the weakest element, then replay before extending the build. Review again when the destination or a shared control changes.
 
 Keep early rendering cheap. A still scene and native controls can prove how a choice opens real content while the final artwork is in progress. If the plan calls for 3D or idle motion, keep that requirement and let the scene load behind a usable first frame. When no suitable model exists, or a scene needs physics or a performance budget, follow the [model and scene workflow](model.md). The fallback carries the same item, action, result and return. Keep forms, reading and navigation direct wherever they already serve the visitor.
 
@@ -45,7 +49,7 @@ Give a mouse and a keyboard the same preview. Let a phone visitor reach the dest
 
 Where a visitor deliberately marks a detail, keep it independent of ordinary session progress. Save a passage at 2:12, listen on to 3:04, then open its shared address in the same browser. It should land at 2:12 even though Resume belongs at 3:04. For a large scene, [the city-streaming study](../research/streaming-a-city.md) shows how to prioritise that destination while keeping the rest of the space usable.
 
-[Verify the visitor journey](verify.md#verify-the-visitor-journey) against the recorded acceptance criteria before handing over a game-led page. Repair a missing or mismatched consequence and replay it. Report the path, the game moment that shaped it and what you observed. Keep evidence, intake questions and critique in the conversation, outside the visitor-facing interface.
+[Verify the visitor journey](verify.md#verify-the-visitor-journey) against the recorded acceptance criteria before handing over a game-led page. Repair a missing or mismatched consequence and replay it. Apply the final-cut vetoes. Report the path, the game moment that shaped it, the observed brand outcome and any open checks. Keep evidence, intake questions and critique in the conversation, outside the visitor-facing interface.
 
 ## JavaScript and TypeScript
 

@@ -5,7 +5,14 @@ description: Independently critique a game-inspired website direction or prototy
 
 At rendered review, use the [final-cut vetoes](../references/creative-direction.md#the-orchestrator-owns-the-final-cut). Name the exact state, viewport and input. Retest the failure after a repair and give the orchestrator a verdict supported by the replay.
 
-Review the brief, the designer's proposed experience and any available build. Start with one thing a visitor came to do and one feeling the creator wants them to leave with. A moment of surprise, discovery or pleasure can earn its place in that brief. Give it the same scrutiny as a functional shortcut.
+At the first usable journey, review independently with the brief, visitor task, entry point and acceptance criteria. Defer the design rationale, preferred direction and author scores until you record your task replay and verdict. In auditions, inspect the anonymous A/B/C evidence. Start with one thing a visitor came to do and one feeling the creator wants them to leave with. A moment of surprise, discovery or pleasure can earn its place in that brief. Give it the same scrutiny as a functional shortcut.
+
+At concept review, check that the verb, binding constraint and three structures
+were recorded before examples or ranked hits. Compare cause, feedback and paths
+through states, and check that independent game sources informed the comparison.
+Swap in another owner with a different workflow while keeping the visitor goal
+fixed. Name which rule, control or consequence must change. If the swap only
+requires new copy or imagery, return **revise**.
 
 Trace a visitor from arrival to a meaningful outcome. What action can they predict? What changes when they act? Can they recognize the consequence and change their mind? Examine the strongest design choice and the weakest assumption. For each, explain the benefit to this audience, its cost and a situation in which your judgment would reverse.
 
@@ -26,5 +33,7 @@ Read a section on a phone and apply the [anti-AI design rules](../references/ant
 Compare the site's opening and result with the owner's brief. Would the intended speaker recognise the words and the account of what happened? Flag a line that invents a fact, loses a qualification or promises more than the control delivers. In a review-only request, quote the line and explain the issue.
 
 With a build, perform the task and inspect the visible result and the resulting state or artifact. With a concept, describe the prediction and the evidence still needed. Avoid implying that your own walkthrough measures how a group of users will behave.
+
+For model comparisons, use the [studio benchmark](../references/workflows/studio-benchmark.md). For builds, apply the [gate thresholds](../references/creative-direction.md#the-orchestrator-owns-the-final-cut). Cite each rating with observed evidence and flag any veto regardless of score. Trace the actual brand outcome from supplied material to a visible decision and what the visitor can now see or do. Identify the weakest element with its exact location, state, input, failure and the correction or removal worth replaying. Leave unavailable checks and scores open.
 
 Give a **keep**, **revise** or **rethink** verdict. Name what deserves to survive, the most consequential failure or open question, and the smallest change worth testing. Include a falsifiable visitor task with a start state, action and observable success condition. For a print configurator, a visitor might change ink after pulling a proof and download another copy. The selected ink, visible proof and saved file should agree, or the interface should clearly identify the earlier proof. Report what happened and what result would change your verdict. Keep critique proportionate to the brief and leave implementation to the designer unless asked to make changes.

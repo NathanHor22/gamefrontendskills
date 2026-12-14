@@ -63,11 +63,15 @@ The agent running the build gets final cut. Same promise all the way through, ye
 
 Say you want a character-select portfolio. The **philosopher** studies how a fighting game lets you browse its roster. The **designer** gives each project a slot and works out what’s worth seeing when you pick it.
 
+Got footage of a menu getting that choice right? The **video analyst** finds the moment the player gets their bearings and shows what changes after they press. The **librarian** looks up how to build that control, drawing on 38 curated frontend constructions. [Browse the component constructions](skills/game-ui-frontend/references/components.md)
+
 **Unslop** has a go as soon as that first screen works. Pick the circuit board, pick the software project. Both give you the same tidy little blurb? Back in you go, mate. Show us the board working in someone’s hand. Let us poke through the software files. Once those pages are hooked up, Unslop tries both again and checks that hitting Back lands you on the project you just left.
 
 The **critic** takes the finished thing on the night bus. Does this website still stand out on a rainy night in stoke? If you asked for only the selected portrait to lift, it gets dutty and starts wetting things up yea. And straight up tells the agent it's taking the piss and having a howler
 
-[The four roles](skills/game-ui-frontend/agents/) · [What Nathan’s globe and Quipus taught us to check](skills/game-ui-frontend/references/art-direction-review.md) · [Creative direction and final cut](skills/game-ui-frontend/references/creative-direction.md) · [Menu studies](skills/game-ui-frontend/references/research/menu-direction.md) · [Pull a registration proof](skills/game-ui-frontend/templates/proof-table.html) · [Print Room demo](skills/game-ui-frontend/templates/print-room.html)
+[The six roles](skills/game-ui-frontend/agents/) · [What Nathan’s globe and Quipus taught us to check](skills/game-ui-frontend/references/art-direction-review.md) · [Creative direction and final cut](skills/game-ui-frontend/references/creative-direction.md) · [Menu studies](skills/game-ui-frontend/references/research/menu-direction.md) · [Pull a registration proof](skills/game-ui-frontend/templates/proof-table.html) · [Print Room demo](skills/game-ui-frontend/templates/print-room.html)
+
+Before picking a direction, the agent renders three prototypes from the same brief. Each gives the visitor the same job, with a different layout, look and feel, and way to interact. See them side by side on desktop and phone, before the action, as it happens and once things settle. For the blind critique, the reviewer gets the brief and the A/B/C captures, with the authors’ names, pitches and scores held back until the verdict is in. The studio uses 92 out of 100 as its internal editorial bar and requires the review gates to pass. The score carries no guarantees. If a direction never renders, mark it unverified. [Run an audition](skills/game-ui-frontend/references/workflows/audition.md) · [Compare studio runs](skills/game-ui-frontend/references/workflows/studio-benchmark.md)
 
 The research covers **260 game/edition profiles**, **407 visual observations from 114 reviewed images and 100 video sources**, and **24 original web interaction patterns**. Man’s done the homework, fam.
 
@@ -77,23 +81,27 @@ Want to know why that little arrow’s there, mate? Pick another room in the Pic
 
 [All 150 PSP clips](skills/game-ui-frontend/references/research/handheld-control-footage.md) · [Start screens and menus](skills/game-ui-frontend/references/research/title-screens.md) · [Video studies](skills/game-ui-frontend/references/research/game-design-philosophy.md) · [Library commands](skills/game-ui-frontend/references/library.md)
 
+- [Level-design experiment](skills/game-ui-frontend/references/research/level-design-experiment.md) for how the size of rooms and doorways changes the routes players take.
+- [Immersion and context](skills/game-ui-frontend/references/research/immersion-and-context.md) for what the setting helps visitors understand and do.
+- [UI design process](skills/game-ui-frontend/references/research/ui-design-process.md) for how teams take an interface from early decisions to finished controls.
+
 ### Under the bonnet
 
 Working on the skill itself? Run these from the repo, bossman.
 
 ```sh
 npm ci --ignore-scripts
-node --test tests/library.test.mjs tests/package.test.mjs
+node --test tests/library.test.mjs tests/package.test.mjs tests/components.test.mjs tests/video-study.test.mjs
 npm run check
 ```
 
 For the browser checks, run `npx playwright install chromium`, then:
 
 ```sh
-node --test --test-concurrency=1 tests/browser.test.mjs
+node --test --test-concurrency=1 tests/browser.test.mjs tests/audition.test.mjs
 ```
 
-Want to see the reports? Open your system’s temporary folder and look for directories starting with `guf-browser-`. They’re in there somewhere, hiding like your mate when it’s his round.
+Want to see the reports? Open your system’s temporary folder and look for directories starting with `guf-browser-` for the browser checks or `game-ui-frontend-audition-` for auditions. They’re in there somewhere, hiding like your mate when it’s his round.
 
 [Browser setup](skills/game-ui-frontend/SKILL.md#tools)
 

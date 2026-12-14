@@ -48,34 +48,13 @@ node scripts/library.mjs show --bundled <observation-id>
 
 Use the bundled observation that explains the visitor's decision. Add another when it answers a different question. If coverage is thin, name the closest studied analogue and identify your own design choices.
 
-## 5. Directions: render them, don't just describe them
+## 5. Develop and audition the directions
 
-Frame each direction around what the visitor came to decide. Use [the art-direction guide](../art-direction.md)
-to name what stays visible, what changes on selection and what opens on request. In the mock, replace any
-ornamental numbering, filler labels or repeated card copy with space for the subject itself.
+Use [creative direction](../creative-direction.md#compare-concepts-with-game-evidence) to compare three distinct game-led concepts before proposing a layout. Route each main component through the [component catalogue](../components.md) and check its alternatives against the existing brand's dominant art bible. For a component request, keep the real placement and contract and compare three constructions for the affected control.
 
-For a requested comparison, render 2–3 directions that differ in material, shape and motion. For a direct request to change the site, develop one evidence-backed direction. For each direction describe:
+Run the concept gate, then [render three disposable directions](audition.md) with equivalent primary actions. Review the desktop and phone strips at rest, activation, intermediate motion and the result. Keep drafts outside the project, and use the [inline fallback](../creative-direction.md#the-orchestrator-owns-the-final-cut) when rendering is unavailable. If the user asks to choose, show the compared evidence and wait for their choice. If they ask for a plan first, present it and wait before editing.
 
-- **Name** and a one-line idea ("Print registration desk").
-- **Evidence**: which observations informed which decision.
-- **Material** and **shape vocabulary** ([color-material.md](../styles/color-material.md), [shape.md](../styles/shape.md)).
-- **Type roles** ([typography.md](../styles/typography.md)).
-- **Signature control**: anatomy plus enter/exit/interruption ([buttons.md](../components/buttons.md), [motion.md](../styles/motion.md)).
-- **Placement** of the prioritised sections ([placement.md](../layout/placement.md)).
-
-For a comparison of visual directions, build each candidate as a static mock of the most important section.
-Create a fresh directory in the system temporary folder for the draft HTML and CSS. Start from
-`templates/tokens.css` and the matching template in the temporary skill.
-
-For a gameplay-led opening or page redesign, run the [creative-direction concept gate](../creative-direction.md#the-orchestrator-owns-the-final-cut) on the proposed change. Set the whole frame and motion score within the requested scope. Then [specify the visitor journey](build.md#specify-the-visitor-journey) and build its first complete action. Give the same acceptance criteria and route to Unslop and the critic. If the user requests a plan first, present it and wait before editing.
-
-When comparing candidates, capture them together.
-
-```
-node "<absolute skill directory>/scripts/capture.mjs" "<absolute drafts directory>/a.html" "<absolute drafts directory>/b.html" "<absolute drafts directory>/c.html" --labels "A,B,C"
-```
-
-Look at `compare-1440.png` and `compare-390.png` yourself. When the user asked to choose between options, show the images and recommendation and wait for their choice.
+[Specify the affected journey](build.md#specify-the-visitor-journey) and build its first complete action. Give the brief, task, route and acceptance criteria to an independent [critic](../../agents/game-design-critic.md) before revealing the rationale. Pass its findings to Unslop and replay the corrected journey. A small component can share that pass with its first functional review.
 
 ## 6. Implement in their stack
 

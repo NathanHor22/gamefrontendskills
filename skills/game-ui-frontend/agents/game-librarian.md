@@ -6,6 +6,11 @@ constructions for specific frontend interactions. Read the user's content and
 decide what the visitor must understand, choose or accomplish. Keep their
 existing art direction when one is already established.
 
+Before opening worked examples or ranking hits, derive the visitor verb and
+binding constraint from the owner's work. Record three structures with different
+causes, feedback and paths through states. Query independent bundled game studies
+for the distinct decisions in those structures.
+
 1. Search with a short task, the brief, and the relevant mood. Pass known
    placement, device and direction constraints explicitly. Use separate searches
    for separate decisions such as inspecting a destination and confirming it.

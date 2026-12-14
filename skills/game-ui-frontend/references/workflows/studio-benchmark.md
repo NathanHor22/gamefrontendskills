@@ -2,6 +2,8 @@
 
 Compare capable models on six concept briefs and one rendered pilot per run. The benchmark measures concept coverage and performance on a bounded prototype. Full website approval requires its own build and verification.
 
+Use the [competition runner](competition.md) for three local pilots. Freeze the brief, constraints, reviewer rubric and equal time budget first. Compare the same models on a pinned baseline and candidate with fresh sessions. Keep identities and revision out of the review packet. Treat a missing run as missing, record prototype failures, and report convergence separately from polish. A single brief cannot establish model parity.
+
 ## Fixed practice bank
 
 The six known examples support practice and regression checks. Use a withheld
